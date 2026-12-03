@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T00:07+09:00",
+ "generated_at": "2026-12-04T02:18+09:00",
  "games": [
   {
    "id": "SAZP",
@@ -8,10 +8,10 @@
    "color": "#5F5E5A",
    "text_color": "#FFFFFF",
    "install": {
-    "bytes": 8108185173,
+    "bytes": 8280050401,
     "basis": "Steam の配信データ（Windows・日本語で入るファイルの合計）",
     "official": false,
-    "checked_at": "2026-12-03T00:07+09:00"
+    "checked_at": "2026-12-04T02:18+09:00"
    }
   },
   {
@@ -24,7 +24,7 @@
     "bytes": 84278446513,
     "basis": "Steam の配信データ（Windows・日本語で入るファイルの合計）",
     "official": false,
-    "checked_at": "2026-12-03T00:07+09:00"
+    "checked_at": "2026-12-04T02:18+09:00"
    }
   },
   {
@@ -37,7 +37,7 @@
     "bytes": 142584992922,
     "basis": "Steam の配信データ（Windows・日本語で入るファイルの合計）",
     "official": false,
-    "checked_at": "2026-12-03T00:07+09:00"
+    "checked_at": "2026-12-04T02:18+09:00"
    }
   },
   {
@@ -50,7 +50,7 @@
     "bytes": 90621933359,
     "basis": "Steam の配信データ（Windows・日本語で入るファイルの合計）",
     "official": false,
-    "checked_at": "2026-12-03T00:07+09:00"
+    "checked_at": "2026-12-04T02:18+09:00"
    }
   },
   {
@@ -60,10 +60,10 @@
    "color": "#712B13",
    "text_color": "#FFFFFF",
    "install": {
-    "bytes": 77343930988,
+    "bytes": 81280572869,
     "basis": "Steam の配信データ（Windows・日本語で入るファイルの合計）",
     "official": false,
-    "checked_at": "2026-12-03T00:07+09:00"
+    "checked_at": "2026-12-04T02:18+09:00"
    }
   },
   {
@@ -86,7 +86,7 @@
       32558031571
      ]
     ],
-    "checked_at": "2026-12-03T00:07+09:00"
+    "checked_at": "2026-12-04T02:18+09:00"
    }
   },
   {
@@ -123,7 +123,7 @@
      ]
     ],
     "version": "Ver.7.2.0",
-    "checked_at": "2026-12-03T00:07+09:00"
+    "checked_at": "2026-12-04T02:18+09:00"
    }
   },
   {
@@ -147,7 +147,7 @@
      ]
     ],
     "version": "Ver.4.7.0",
-    "checked_at": "2026-12-03T00:07+09:00"
+    "checked_at": "2026-12-04T02:18+09:00"
    }
   },
   {
@@ -170,7 +170,7 @@
       2334759467
      ]
     ],
-    "checked_at": "2026-12-03T00:07+09:00",
+    "checked_at": "2026-12-04T02:18+09:00",
     "note": "Steam 版の配信データには音声が含まれていないため、日本語音声の大きさを足しています"
    }
   },
@@ -189,48 +189,6 @@
   }
  ],
  "items": [
-  {
-   "id": "steam-3576070-704401852199862274",
-   "game": "SAZP",
-   "kind": "news",
-   "title": "既知の問題",
-   "all_day": false,
-   "dl": "unknown",
-   "status": "announced",
-   "basis": [
-    "Steamのお知らせ（種類: ニュース）"
-   ],
-   "sources": [
-    {
-     "label": "Steamのお知らせ「既知の問題」",
-     "url": "https://store.steampowered.com/news/app/3576070/view/704401852199862274"
-    }
-   ],
-   "source_key": "steam:3576070",
-   "start": "2026-08-05T11:13+09:00",
-   "excerpt": "こんにちは。サドンアタック：ゼロポイントです。現在発生している問題について、詳細をご案内いたします。下記の一時的な回避策をご確認ください。\\[既知の問題](調査中)マウスのポーリングレートを4K以上に設定すると、画面のカクつきが発生します回避策:一時的な対処法として、マウスのポ…"
-  },
-  {
-   "id": "steam-1778820-702150052386177071",
-   "game": "T8",
-   "kind": "news",
-   "title": "『てっけん！ゆるっとカートゥーン』アリサ編 ~バグるほどLoveしてる~",
-   "all_day": false,
-   "dl": "unknown",
-   "status": "announced",
-   "basis": [
-    "Steamのお知らせ（種類: ニュース）"
-   ],
-   "sources": [
-    {
-     "label": "Steamのお知らせ「『てっけん！ゆるっとカートゥーン』アリサ編 ~バグるほどLoveしてる~」",
-     "url": "https://store.steampowered.com/news/app/1778820/view/702150052386177071"
-    }
-   ],
-   "source_key": "steam:1778820",
-   "start": "2026-08-05T20:20+09:00",
-   "excerpt": "アリサ編~バグるほどLoveしてる~好きがあふれて、首まで飛んじゃう。▼ご視聴はこちら今後の配信情報は公式チャンネル・公式SNSでチェック！■鉄拳公式Xhttps://x.com/TEKKEN_Project■鉄拳公式Instagramhttps://www.instagram…"
-  },
   {
    "id": "steam-3576070-704401852199862471",
    "game": "SAZP",
@@ -3511,7 +3469,7 @@
    "id": "nikke-9dcf8758ad261a4504a90e0a88db6c0a42a8",
    "game": "NIKKE",
    "kind": "news",
-   "title": "11月19日既知の問題について（11月27日更新）",
+   "title": "11月19日既知の問題について（12月3日更新）",
    "all_day": false,
    "dl": "unknown",
    "status": "announced",
@@ -3520,7 +3478,7 @@
    ],
    "sources": [
     {
-     "label": "NIKKE 公式サイト「11月19日既知の問題について（11月27日更新）」",
+     "label": "NIKKE 公式サイト「11月19日既知の問題について（12月3日更新）」",
      "url": "https://nikke-jp.com/newsdetail.html?content_id=9dcf8758ad261a4504a90e0a88db6c0a42a8"
     }
    ],
@@ -4024,47 +3982,128 @@
    "id": "nikke-b0159326ab30aa475ea824ea7db910e97e30",
    "game": "NIKKE",
    "kind": "patch",
-   "title": "12月3日のアップデートについて",
-   "all_day": false,
+   "title": "12月3日のアップデートについて（12月3日更新）",
+   "all_day": true,
    "dl": "yes",
-   "status": "scheduled",
+   "status": "confirmed",
    "basis": [
     "NIKKE 公式サイトのお知らせ（2026/11/30 掲載）",
-    "本文に記載の日時「2026年12月3日11:00」",
-    "公式告知に「ゲームクライアントがアップデートされる」旨の記載あり"
+    "公式告知に「ゲームクライアントがアップデートされる」旨の記載あり",
+    "公式告知でメンテナンス終了（実施済み）を確認"
    ],
    "sources": [
     {
-     "label": "NIKKE 公式サイト「12月3日のアップデートについて」",
+     "label": "NIKKE 公式サイト「12月3日のアップデートについて（12月3日更新）」",
      "url": "https://nikke-jp.com/newsdetail.html?content_id=b0159326ab30aa475ea824ea7db910e97e30"
+    },
+    {
+     "label": "NIKKE 公式サイト「12月3日のアップデートによる改善事項」",
+     "url": "https://nikke-jp.com/newsdetail.html?content_id=ef2d938ca922ba4e90a8139a9e70953b0ddc"
     }
    ],
    "source_key": "nikke",
-   "start": "2026-12-03T11:00+09:00",
-   "excerpt": "親愛なる指揮官様 『勝利の女神:NIKKE』はアップデートのため、2026年12月3日にメンテナンスを実施する予定です。メンテナンス中はゲームに接続できませんので、ご迷惑をおかけいたしますが、ご理解ご協力のほどよろしくお願いいたします。 今回のアップデートではゲームクライアント…"
+   "start": "2026-12-03",
+   "excerpt": "親愛なる指揮官様 アップデートのメンテナンスが終了し、サーバー再開されました。ゲームにログインしていただけます。この度のメンテナンス補償をゲーム中のメールに配布いたしました。お受け取りください。 今回のアップデートではゲームクライアントがアップデートされるため、ストアから最新バ…"
   },
   {
-   "id": "steam-3576070-704412002724875107",
-   "game": "SAZP",
-   "kind": "maint",
-   "title": "[Upcoming] 12/03 定期メンテナンスのお知らせ (JST 14:00 - 17:30)",
+   "id": "steam-570-689775303935921243",
+   "game": "DOTA",
+   "kind": "major",
+   "title": "ダークカーニバル再び：コズミックカオス開幕",
    "all_day": false,
-   "dl": "unknown",
-   "status": "scheduled",
+   "dl": "yes",
+   "status": "confirmed",
    "basis": [
-    "Steamのお知らせ（種類: ニュース）",
-    "告知タイトルに記載の日付「12/03 (JST 14:00 - 17:30)」"
+    "Steamのお知らせ（種類: 大型アップデート）",
+    "Steam の公開ビルドが更新されました（ビルドID 27105673、2026/12/03 12:38）"
    ],
    "sources": [
     {
-     "label": "Steamのお知らせ「[Upcoming] 12/03 定期メンテナンスのお知らせ (JST 14:…」",
+     "label": "Steamのお知らせ「ダークカーニバル再び：コズミックカオス開幕」",
+     "url": "https://store.steampowered.com/news/app/570/view/689775303935921243"
+    },
+    {
+     "label": "Steam ストアページ",
+     "url": "https://store.steampowered.com/app/570/"
+    }
+   ],
+   "source_key": "steam:570",
+   "start": "2026-12-03T12:38+09:00",
+   "excerpt": "ここまで辛抱強くお待ちいただいたみなさん――ほとんどのみなさん。待っていなかった人もいるようですが――これ以上お待たせすることはありません。ここからは「自分の正気を疑う」という楽しくない時間の始まりです。正気を失った？それとも、あれは夢？でも、夢ならばあなたのインベントリにある…"
+  },
+  {
+   "id": "steam-3576070-704412637438411278",
+   "game": "SAZP",
+   "kind": "patch",
+   "title": "[12/03] パッチノート",
+   "all_day": false,
+   "dl": "yes",
+   "status": "confirmed",
+   "basis": [
+    "Steamのお知らせ（種類: ニュース）",
+    "関連する告知:「[Completed] 12/03 定期メンテナンスのお知らせ (JST 14:00 - 19:00)」",
+    "告知タイトルに記載の日付「12/03 (JST 14:00 - 19:00)」",
+    "Steam の公開ビルドが更新されました（ビルドID 27111870、2026/12/03 18:48）"
+   ],
+   "sources": [
+    {
+     "label": "Steamのお知らせ「[12/03] パッチノート」",
+     "url": "https://store.steampowered.com/news/app/3576070/view/704412637438411278"
+    },
+    {
+     "label": "Steamのお知らせ「[Completed] 12/03 定期メンテナンスのお知らせ (JST 14…」",
      "url": "https://store.steampowered.com/news/app/3576070/view/704412002724875107"
+    },
+    {
+     "label": "Steam ストアページ",
+     "url": "https://store.steampowered.com/app/3576070/"
     }
    ],
    "source_key": "steam:3576070",
    "start": "2026-12-03T14:00+09:00",
-   "end": "2026-12-03T17:30+09:00",
-   "excerpt": "こんにちは。「サドンアタック：ゼロポイント」です。「サドンアタック：ゼロポイント」では以下の日程にて定期メンテナンスを実施いたします。メンテナンス中はゲームをご利用いただけません。メンテナンス期間12/3(木) 14:00 ～ 17:30 (JST)メンテナンス期間は状況により…"
+   "end": "2026-12-03T19:00+09:00",
+   "excerpt": "こんにちは。サドンアタック：ゼロポイントです。本日の定期メンテナンスで適用されたアップデート内容をお知らせいたします。詳細は以下のパッチノートをご確認ください。パッチノート▣ サーバー統合単一サーバーに統合今後、サドンアタック：ゼロポイントはランチャーでの地域選択機能が削除され…"
+  },
+  {
+   "id": "nikke-4e703f50aab20a41b1aa4f7a856f2344e8ac",
+   "game": "NIKKE",
+   "kind": "news",
+   "title": "12月3日既知の問題について",
+   "all_day": false,
+   "dl": "unknown",
+   "status": "announced",
+   "basis": [
+    "NIKKE 公式サイトのお知らせ"
+   ],
+   "sources": [
+    {
+     "label": "NIKKE 公式サイト「12月3日既知の問題について」",
+     "url": "https://nikke-jp.com/newsdetail.html?content_id=4e703f50aab20a41b1aa4f7a856f2344e8ac"
+    }
+   ],
+   "source_key": "nikke",
+   "start": "2026-12-03T17:43+09:00"
+  },
+  {
+   "id": "steam-3576070-704412637438411318",
+   "game": "SAZP",
+   "kind": "news",
+   "title": "現在確認されている不具合・問題について",
+   "all_day": false,
+   "dl": "unknown",
+   "status": "announced",
+   "basis": [
+    "Steamのお知らせ（種類: ニュース）"
+   ],
+   "sources": [
+    {
+     "label": "Steamのお知らせ「現在確認されている不具合・問題について」",
+     "url": "https://store.steampowered.com/news/app/3576070/view/704412637438411318"
+    }
+   ],
+   "source_key": "steam:3576070",
+   "start": "2026-12-03T19:11+09:00",
+   "excerpt": "こんにちは。「サドンアタック：ゼロポイント」です。いつも『サドンアタック：ゼロポイント』をご利用いただき、誠にありがとうございます。現在、ゲーム内において以下の不具合・問題を確認しております。プレイヤーの皆様にはご不便・ご迷惑をおかけしておりますことを深くお詫び申し上げます。\\…"
   },
   {
    "id": "lol-26-24",
@@ -4104,7 +4143,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-03T00:07+09:00"
+   "last_success": "2026-12-04T02:18+09:00"
   },
   {
    "key": "steam:3576070",
@@ -4114,7 +4153,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-03T00:07+09:00"
+   "last_success": "2026-12-04T02:18+09:00"
   },
   {
    "key": "steam:2357570",
@@ -4124,7 +4163,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-03T00:07+09:00"
+   "last_success": "2026-12-04T02:18+09:00"
   },
   {
    "key": "steam:1778820",
@@ -4134,7 +4173,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-03T00:07+09:00"
+   "last_success": "2026-12-04T02:18+09:00"
   },
   {
    "key": "steam:1364780",
@@ -4144,7 +4183,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-03T00:07+09:00"
+   "last_success": "2026-12-04T02:18+09:00"
   },
   {
    "key": "steam:570",
@@ -4154,7 +4193,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-03T00:07+09:00"
+   "last_success": "2026-12-04T02:18+09:00"
   },
   {
    "key": "steam:2584990",
@@ -4164,7 +4203,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-03T00:07+09:00"
+   "last_success": "2026-12-04T02:18+09:00"
   },
   {
    "key": "steam:4162040",
@@ -4174,7 +4213,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-03T00:07+09:00"
+   "last_success": "2026-12-04T02:18+09:00"
   },
   {
    "key": "blizzard_ow",
@@ -4184,7 +4223,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-03T00:07+09:00"
+   "last_success": "2026-12-04T02:18+09:00"
   },
   {
    "key": "shadowverse_wb",
@@ -4194,7 +4233,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-03T00:07+09:00"
+   "last_success": "2026-12-04T02:18+09:00"
   },
   {
    "key": "tekken8",
@@ -4204,7 +4243,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-03T00:07+09:00"
+   "last_success": "2026-12-04T02:18+09:00"
   },
   {
    "key": "sf6_official",
@@ -4214,7 +4253,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-03T00:07+09:00"
+   "last_success": "2026-12-04T02:18+09:00"
   },
   {
    "key": "hoyoplay",
@@ -4226,7 +4265,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-03T00:07+09:00"
+   "last_success": "2026-12-04T02:18+09:00"
   },
   {
    "key": "hoyoverse:gopR6Cufr3",
@@ -4236,7 +4275,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-03T00:07+09:00"
+   "last_success": "2026-12-04T02:18+09:00"
   },
   {
    "key": "hoyoverse:4ziysqXOQ8",
@@ -4246,7 +4285,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-03T00:07+09:00"
+   "last_success": "2026-12-04T02:18+09:00"
   },
   {
    "key": "hoyoverse:U5hbdsT9W7",
@@ -4256,7 +4295,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-03T00:07+09:00"
+   "last_success": "2026-12-04T02:18+09:00"
   },
   {
    "key": "lol",
@@ -4266,7 +4305,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-03T00:07+09:00"
+   "last_success": "2026-12-04T02:18+09:00"
   },
   {
    "key": "nikke",
@@ -4276,7 +4315,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-03T00:07+09:00"
+   "last_success": "2026-12-04T02:18+09:00"
   }
  ]
 }
