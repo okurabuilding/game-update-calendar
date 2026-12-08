@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T13:24+09:00",
+ "generated_at": "2026-12-09T03:26+09:00",
  "games": [
   {
    "id": "SAZP",
@@ -11,7 +11,7 @@
     "bytes": 8280022985,
     "basis": "Steam の配信データ（Windows・日本語で入るファイルの合計）",
     "official": false,
-    "checked_at": "2026-12-08T13:24+09:00"
+    "checked_at": "2026-12-09T03:26+09:00"
    }
   },
   {
@@ -24,7 +24,7 @@
     "bytes": 84278446513,
     "basis": "Steam の配信データ（Windows・日本語で入るファイルの合計）",
     "official": false,
-    "checked_at": "2026-12-08T13:24+09:00"
+    "checked_at": "2026-12-09T03:26+09:00"
    }
   },
   {
@@ -37,7 +37,7 @@
     "bytes": 142584992922,
     "basis": "Steam の配信データ（Windows・日本語で入るファイルの合計）",
     "official": false,
-    "checked_at": "2026-12-08T13:24+09:00"
+    "checked_at": "2026-12-09T03:26+09:00"
    }
   },
   {
@@ -50,7 +50,7 @@
     "bytes": 90621933359,
     "basis": "Steam の配信データ（Windows・日本語で入るファイルの合計）",
     "official": false,
-    "checked_at": "2026-12-08T13:24+09:00"
+    "checked_at": "2026-12-09T03:26+09:00"
    }
   },
   {
@@ -63,7 +63,7 @@
     "bytes": 81380896015,
     "basis": "Steam の配信データ（Windows・日本語で入るファイルの合計）",
     "official": false,
-    "checked_at": "2026-12-08T13:24+09:00"
+    "checked_at": "2026-12-09T03:26+09:00"
    }
   },
   {
@@ -86,7 +86,7 @@
       32557800793
      ]
     ],
-    "checked_at": "2026-12-08T13:24+09:00"
+    "checked_at": "2026-12-09T03:26+09:00"
    }
   },
   {
@@ -123,7 +123,7 @@
      ]
     ],
     "version": "Ver.7.2.0",
-    "checked_at": "2026-12-08T13:24+09:00"
+    "checked_at": "2026-12-09T03:26+09:00"
    }
   },
   {
@@ -147,7 +147,7 @@
      ]
     ],
     "version": "Ver.4.7.0",
-    "checked_at": "2026-12-08T13:24+09:00"
+    "checked_at": "2026-12-09T03:26+09:00"
    }
   },
   {
@@ -170,7 +170,7 @@
       2334759467
      ]
     ],
-    "checked_at": "2026-12-08T13:24+09:00",
+    "checked_at": "2026-12-09T03:26+09:00",
     "note": "Steam 版の配信データには音声が含まれていないため、日本語音声の大きさを足しています"
    }
   },
@@ -214,27 +214,6 @@
    "start": "2026-08-10T12:10+09:00",
    "end": "2026-08-12T07:00+09:00",
    "size": "約8GB（公式告知・PC）"
-  },
-  {
-   "id": "steam-2357570-670624854980953450",
-   "game": "OW",
-   "kind": "news",
-   "title": "Everything New in Overwatch Season 4: Heroes of Busan",
-   "all_day": false,
-   "dl": "unknown",
-   "status": "announced",
-   "basis": [
-    "Steamのお知らせ（種類: ニュース）"
-   ],
-   "sources": [
-    {
-     "label": "Steamのお知らせ「Everything New in Overwatch Season 4: H…」",
-     "url": "https://store.steampowered.com/news/app/2357570/view/670624854980953450"
-    }
-   ],
-   "source_key": "steam:2357570",
-   "start": "2026-08-11T02:58+09:00",
-   "excerpt": "Busan is worth defending. Its streets have survived Omnic attacks, its skyline has become one of Overwatch’s most recognizable battleground…"
   },
   {
    "id": "lol-26-16",
@@ -342,33 +321,6 @@
    "excerpt": "いよいよ最終カウントダウンが始まりました。選手やタレントが集結し、今後2週間、上海がDotaの世界の中心となる準備がすっかり整ってきています。 みなさんもファンタジーロスターの編成を終え、最初のラウンドの予想を確定させ、観戦の準備を整えましょう。The Internationa…"
   },
   {
-   "id": "nikke-1e7395fbaa43aa4e86aa611ae3f089a02206",
-   "game": "NIKKE",
-   "kind": "patch",
-   "title": "8月13日のアップデートについて（8月20日更新）",
-   "all_day": true,
-   "dl": "yes",
-   "status": "confirmed",
-   "basis": [
-    "NIKKE 公式サイトのお知らせ（2026/08/10 掲載）",
-    "公式告知に「ゲームクライアントがアップデートされる」旨の記載あり",
-    "公式告知でメンテナンス終了（実施済み）を確認"
-   ],
-   "sources": [
-    {
-     "label": "NIKKE 公式サイト「8月13日のアップデートについて（8月20日更新）」",
-     "url": "https://nikke-jp.com/newsdetail.html?content_id=1e7395fbaa43aa4e86aa611ae3f089a02206"
-    },
-    {
-     "label": "NIKKE 公式サイト「8月13日のアップデートによる改善事項」",
-     "url": "https://nikke-jp.com/newsdetail.html?content_id=adbb3101af410a4629a8f3ba606b51126151"
-    }
-   ],
-   "source_key": "nikke",
-   "start": "2026-08-13",
-   "excerpt": "親愛なる指揮官様 アップデートのメンテナンスが終了し、サーバー再開されました。ゲームにログインしていただけます。この度のメンテナンス補償をゲーム中のメールに配布いたしました。お受け取りください。 今回のアップデートではゲームクライアントがアップデートされるため、ストアから最新バ…"
-  },
-  {
    "id": "ow-patch-2026-08-12",
    "game": "OW",
    "kind": "patch",
@@ -409,6 +361,26 @@
    ],
    "source_key": "nikke",
    "start": "2026-08-13T06:42+09:00"
+  },
+  {
+   "id": "nikke-adbb3101af410a4629a8f3ba606b51126151",
+   "game": "NIKKE",
+   "kind": "news",
+   "title": "8月13日のアップデートによる改善事項",
+   "all_day": false,
+   "dl": "unknown",
+   "status": "announced",
+   "basis": [
+    "NIKKE 公式サイトのお知らせ"
+   ],
+   "sources": [
+    {
+     "label": "NIKKE 公式サイト「8月13日のアップデートによる改善事項」",
+     "url": "https://nikke-jp.com/newsdetail.html?content_id=adbb3101af410a4629a8f3ba606b51126151"
+    }
+   ],
+   "source_key": "nikke",
+   "start": "2026-08-13T06:50+09:00"
   },
   {
    "id": "steam-3576070-679632688090448517",
@@ -4076,13 +4048,34 @@
    "start": "2026-12-08T10:56+09:00"
   },
   {
+   "id": "steam-3576070-704412637438414104",
+   "game": "SAZP",
+   "kind": "maint",
+   "title": "[Upcoming] マッチング改善に関するメンテナンスのお知らせ：12/10(木) 14:00 ～ 15:30 (JST)",
+   "all_day": false,
+   "dl": "unknown",
+   "status": "announced",
+   "basis": [
+    "Steamのお知らせ（種類: ニュース）"
+   ],
+   "sources": [
+    {
+     "label": "Steamのお知らせ「[Upcoming] マッチング改善に関するメンテナンスのお知らせ：12/10…」",
+     "url": "https://store.steampowered.com/news/app/3576070/view/704412637438414104"
+    }
+   ],
+   "source_key": "steam:3576070",
+   "start": "2026-12-08T19:00+09:00",
+   "excerpt": "皆さん、こんにちは。サドンアタック：ゼロポイントです。安定したゲームサービスを提供するため、マッチング改善に関するメンテナンスを実施いたします。詳細は下記をご確認ください。メンテナンス期間12/10(木) 14:00 ～ 15:30 (JST)メンテナンス時間は状況により変更さ…"
+  },
+  {
    "id": "lol-26-24",
    "game": "LOL",
    "kind": "patch",
    "title": "パッチ 26.24",
    "all_day": true,
    "dl": "yes",
-   "status": "scheduled",
+   "status": "announced",
    "basis": [
     "Riot 公式パッチスケジュール: パッチ 26.24 は 2026/12/09（太平洋時間）",
     "LoL の定期パッチは Riot クライアントでのダウンロードが必要"
@@ -4134,7 +4127,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-08T13:24+09:00"
+   "last_success": "2026-12-09T03:26+09:00"
   },
   {
    "key": "steam:3576070",
@@ -4144,7 +4137,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-08T13:24+09:00"
+   "last_success": "2026-12-09T03:26+09:00"
   },
   {
    "key": "steam:2357570",
@@ -4154,7 +4147,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-08T13:24+09:00"
+   "last_success": "2026-12-09T03:26+09:00"
   },
   {
    "key": "steam:1778820",
@@ -4164,7 +4157,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-08T13:24+09:00"
+   "last_success": "2026-12-09T03:26+09:00"
   },
   {
    "key": "steam:1364780",
@@ -4174,7 +4167,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-08T13:24+09:00"
+   "last_success": "2026-12-09T03:26+09:00"
   },
   {
    "key": "steam:570",
@@ -4184,7 +4177,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-08T13:24+09:00"
+   "last_success": "2026-12-09T03:26+09:00"
   },
   {
    "key": "steam:2584990",
@@ -4194,7 +4187,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-08T13:24+09:00"
+   "last_success": "2026-12-09T03:26+09:00"
   },
   {
    "key": "steam:4162040",
@@ -4204,7 +4197,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-08T13:24+09:00"
+   "last_success": "2026-12-09T03:26+09:00"
   },
   {
    "key": "blizzard_ow",
@@ -4214,7 +4207,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-08T13:24+09:00"
+   "last_success": "2026-12-09T03:26+09:00"
   },
   {
    "key": "shadowverse_wb",
@@ -4224,7 +4217,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-08T13:24+09:00"
+   "last_success": "2026-12-09T03:26+09:00"
   },
   {
    "key": "tekken8",
@@ -4234,7 +4227,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-08T13:24+09:00"
+   "last_success": "2026-12-09T03:26+09:00"
   },
   {
    "key": "sf6_official",
@@ -4244,7 +4237,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-08T13:24+09:00"
+   "last_success": "2026-12-09T03:26+09:00"
   },
   {
    "key": "hoyoplay",
@@ -4256,7 +4249,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-08T13:24+09:00"
+   "last_success": "2026-12-09T03:26+09:00"
   },
   {
    "key": "hoyoverse:gopR6Cufr3",
@@ -4266,7 +4259,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-08T13:24+09:00"
+   "last_success": "2026-12-09T03:26+09:00"
   },
   {
    "key": "hoyoverse:4ziysqXOQ8",
@@ -4276,7 +4269,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-08T13:24+09:00"
+   "last_success": "2026-12-09T03:26+09:00"
   },
   {
    "key": "hoyoverse:U5hbdsT9W7",
@@ -4286,7 +4279,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-08T13:24+09:00"
+   "last_success": "2026-12-09T03:26+09:00"
   },
   {
    "key": "lol",
@@ -4296,7 +4289,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-08T13:24+09:00"
+   "last_success": "2026-12-09T03:26+09:00"
   },
   {
    "key": "nikke",
@@ -4306,7 +4299,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-08T13:24+09:00"
+   "last_success": "2026-12-09T03:26+09:00"
   }
  ]
 }
