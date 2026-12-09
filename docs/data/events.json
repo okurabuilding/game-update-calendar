@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T14:46+09:00",
+ "generated_at": "2026-12-10T05:59+09:00",
  "games": [
   {
    "id": "SAZP",
@@ -11,7 +11,7 @@
     "bytes": 8280022985,
     "basis": "Steam の配信データ（Windows・日本語で入るファイルの合計）",
     "official": false,
-    "checked_at": "2026-12-09T14:46+09:00"
+    "checked_at": "2026-12-10T05:59+09:00"
    }
   },
   {
@@ -24,7 +24,7 @@
     "bytes": 87870563198,
     "basis": "Steam の配信データ（Windows・日本語で入るファイルの合計）",
     "official": false,
-    "checked_at": "2026-12-09T14:46+09:00"
+    "checked_at": "2026-12-10T05:59+09:00"
    }
   },
   {
@@ -37,7 +37,7 @@
     "bytes": 142584992922,
     "basis": "Steam の配信データ（Windows・日本語で入るファイルの合計）",
     "official": false,
-    "checked_at": "2026-12-09T14:46+09:00"
+    "checked_at": "2026-12-10T05:59+09:00"
    }
   },
   {
@@ -50,7 +50,7 @@
     "bytes": 90621933359,
     "basis": "Steam の配信データ（Windows・日本語で入るファイルの合計）",
     "official": false,
-    "checked_at": "2026-12-09T14:46+09:00"
+    "checked_at": "2026-12-10T05:59+09:00"
    }
   },
   {
@@ -63,7 +63,7 @@
     "bytes": 81362532315,
     "basis": "Steam の配信データ（Windows・日本語で入るファイルの合計）",
     "official": false,
-    "checked_at": "2026-12-09T14:46+09:00"
+    "checked_at": "2026-12-10T05:59+09:00"
    }
   },
   {
@@ -86,7 +86,7 @@
       32558031587
      ]
     ],
-    "checked_at": "2026-12-09T14:46+09:00"
+    "checked_at": "2026-12-10T05:59+09:00"
    }
   },
   {
@@ -123,7 +123,7 @@
      ]
     ],
     "version": "Ver.7.2.0",
-    "checked_at": "2026-12-09T14:46+09:00"
+    "checked_at": "2026-12-10T05:59+09:00"
    }
   },
   {
@@ -147,7 +147,7 @@
      ]
     ],
     "version": "Ver.4.7.0",
-    "checked_at": "2026-12-09T14:46+09:00"
+    "checked_at": "2026-12-10T05:59+09:00"
    }
   },
   {
@@ -170,7 +170,7 @@
       2334759467
      ]
     ],
-    "checked_at": "2026-12-09T14:46+09:00",
+    "checked_at": "2026-12-10T05:59+09:00",
     "note": "Steam 版の配信データには音声が含まれていないため、日本語音声の大きさを足しています"
    }
   },
@@ -214,61 +214,6 @@
    "start": "2026-08-10T12:10+09:00",
    "end": "2026-08-12T07:00+09:00",
    "size": "約8GB（公式告知・PC）"
-  },
-  {
-   "id": "lol-26-16",
-   "game": "LOL",
-   "kind": "patch",
-   "title": "リーグ・オブ・レジェンド パッチノート 26.16",
-   "all_day": true,
-   "dl": "yes",
-   "status": "confirmed",
-   "basis": [
-    "Riot 公式パッチスケジュール: パッチ 26.16 は 2026/08/12（太平洋時間）",
-    "LoL の定期パッチは Riot クライアントでのダウンロードが必要",
-    "Riot 公式データ（Data Dragon）でバージョン 16.16 の配信を確認"
-   ],
-   "sources": [
-    {
-     "label": "Riot 公式パッチスケジュール",
-     "url": "https://support.riotgames.com/en-us/league-of-legends/gameplay/patch-schedule-league-of-legends"
-    },
-    {
-     "label": "パッチノート（リーグ・オブ・レジェンド パッチノート 26.16）",
-     "url": "https://www.leagueoflegends.com/ja-jp/news/game-updates/league-of-legends-patch-26-16-notes"
-    }
-   ],
-   "source_key": "lol",
-   "start": "2026-08-12",
-   "note": "日付は Riot 公式の予定日（米国太平洋時間）です。日本サーバーへの配信時刻は公式に告知されません。"
-  },
-  {
-   "id": "ow-patch-2026-08-11",
-   "game": "OW",
-   "kind": "major",
-   "title": "[オーバーウォッチ ] 2026年8月12日配信パッチ内容のおしらせ",
-   "all_day": true,
-   "dl": "likely",
-   "status": "announced",
-   "basis": [
-    "Blizzard 公式パッチノート（2026/08/11 掲載）のタイトルに記載の配信日",
-    "新シーズンの開始を含むパッチ:「帝国の覇者 - シーズン4「釜山の英雄たち」」",
-    "ダウンロードの有無は、配信後に Steam のビルド更新で確定します",
-    "関連する告知:「Overwatch Reign of Talon - Season 4: Heroes of Busan Now Live!」"
-   ],
-   "sources": [
-    {
-     "label": "Blizzard 公式パッチノート「[オーバーウォッチ ] 2026年8月12日配信パッチ内容のおしらせ」",
-     "url": "https://overwatch.blizzard.com/ja-jp/news/patch-notes/live/2026/08/#patch-2026-08-11"
-    },
-    {
-     "label": "Steamのお知らせ「Overwatch Reign of Talon - Season 4: He…」",
-     "url": "https://store.steampowered.com/news/app/2357570/view/667246521005115104"
-    }
-   ],
-   "source_key": "blizzard_ow",
-   "start": "2026-08-12",
-   "excerpt": "帝国の覇者 - シーズン4「釜山の英雄たち」 釜山への侵攻を突如として始めたジャンカーとタロン。未知の脅威を前に、新たな英雄(ヒーロー)が、いま立ち上がる——D.Vaの出身部隊「MEKA部隊」リーダーの肩書きを持つメック・パイロット「D.Mon」が新タンクヒーローとして、このシ…"
   },
   {
    "id": "hoyo-GI-v7.0",
@@ -4053,10 +3998,11 @@
    "kind": "maint",
    "title": "[Upcoming] マッチング改善に関するメンテナンスのお知らせ：12/10(木) 14:00 ～ 15:30 (JST)",
    "all_day": false,
-   "dl": "unknown",
+   "dl": "no",
    "status": "announced",
    "basis": [
-    "Steamのお知らせ（種類: ニュース）"
+    "Steamのお知らせ（種類: ニュース）",
+    "前後24時間に Steam のビルド更新がないため、ゲーム本体のダウンロードは発生していません"
    ],
    "sources": [
     {
@@ -4096,18 +4042,24 @@
    "note": "日付は Riot 公式の予定日（米国太平洋時間）です。日本サーバーへの配信時刻は公式に告知されません。"
   },
   {
-   "id": "steam-2357570-678516939583130275",
+   "id": "ow-patch-2026-12-08",
    "game": "OW",
    "kind": "major",
-   "title": "Overwatch Reign of Talon - Season 6: Chasing Shadows Now Live",
+   "title": "[オーバーウォッチ] 2026年12月9日配信パッチ内容のおしらせ",
    "all_day": false,
    "dl": "yes",
    "status": "confirmed",
    "basis": [
-    "Steamのお知らせ（種類: 大型アップデート）",
+    "Blizzard 公式パッチノート（2026/12/08 掲載）のタイトルに記載の配信日",
+    "新シーズンの開始を含むパッチ:「シーズン6:影の行方」",
+    "関連する告知:「Overwatch Reign of Talon - Season 6: Chasing Shadows Now Live」",
     "Steam の公開ビルドが更新されました（ビルドID 26959007、2026/12/09 03:59）"
    ],
    "sources": [
+    {
+     "label": "Blizzard 公式パッチノート「[オーバーウォッチ] 2026年12月9日配信パッチ内容のおしらせ」",
+     "url": "https://overwatch.blizzard.com/ja-jp/news/patch-notes/live/2026/12/#patch-2026-12-08"
+    },
     {
      "label": "Steamのお知らせ「Overwatch Reign of Talon - Season 6: Ch…」",
      "url": "https://store.steampowered.com/news/app/2357570/view/678516939583130275"
@@ -4117,9 +4069,9 @@
      "url": "https://store.steampowered.com/app/2357570/"
     }
    ],
-   "source_key": "steam:2357570",
+   "source_key": "blizzard_ow",
    "start": "2026-12-09T03:59+09:00",
-   "excerpt": "Begin unraveling a new mystery when Season 6 launches on December 8.The Reign of Talon might be through, but you know how it is in the Over…"
+   "excerpt": "シーズン6:影の行方 「オーバーウォッチ」シーズン6で、ある謎が明らかになろうとしています。新たなダメージヒーロー「ハドソン」とともに、徹底的に調査しよう。ハドソンは高い機動力を持つオムニックの探偵であり、敵との距離を詰め、動き続けながら戦うことを得意としています。手がかりを追…"
   },
   {
    "id": "steam-2357570-678516281836568619",
@@ -4242,7 +4194,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-09T14:46+09:00"
+   "last_success": "2026-12-10T05:59+09:00"
   },
   {
    "key": "steam:3576070",
@@ -4252,7 +4204,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-09T14:46+09:00"
+   "last_success": "2026-12-10T05:59+09:00"
   },
   {
    "key": "steam:2357570",
@@ -4262,7 +4214,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-09T14:46+09:00"
+   "last_success": "2026-12-10T05:59+09:00"
   },
   {
    "key": "steam:1778820",
@@ -4272,7 +4224,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-09T14:46+09:00"
+   "last_success": "2026-12-10T05:59+09:00"
   },
   {
    "key": "steam:1364780",
@@ -4282,7 +4234,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-09T14:46+09:00"
+   "last_success": "2026-12-10T05:59+09:00"
   },
   {
    "key": "steam:570",
@@ -4292,7 +4244,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-09T14:46+09:00"
+   "last_success": "2026-12-10T05:59+09:00"
   },
   {
    "key": "steam:2584990",
@@ -4302,7 +4254,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-09T14:46+09:00"
+   "last_success": "2026-12-10T05:59+09:00"
   },
   {
    "key": "steam:4162040",
@@ -4312,7 +4264,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-09T14:46+09:00"
+   "last_success": "2026-12-10T05:59+09:00"
   },
   {
    "key": "blizzard_ow",
@@ -4322,7 +4274,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-09T14:46+09:00"
+   "last_success": "2026-12-10T05:59+09:00"
   },
   {
    "key": "shadowverse_wb",
@@ -4332,7 +4284,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-09T14:46+09:00"
+   "last_success": "2026-12-10T05:59+09:00"
   },
   {
    "key": "tekken8",
@@ -4342,7 +4294,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-09T14:46+09:00"
+   "last_success": "2026-12-10T05:59+09:00"
   },
   {
    "key": "sf6_official",
@@ -4352,7 +4304,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-09T14:46+09:00"
+   "last_success": "2026-12-10T05:59+09:00"
   },
   {
    "key": "hoyoplay",
@@ -4364,7 +4316,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-09T14:46+09:00"
+   "last_success": "2026-12-10T05:59+09:00"
   },
   {
    "key": "hoyoverse:gopR6Cufr3",
@@ -4374,7 +4326,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-09T14:46+09:00"
+   "last_success": "2026-12-10T05:59+09:00"
   },
   {
    "key": "hoyoverse:4ziysqXOQ8",
@@ -4384,7 +4336,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-09T14:46+09:00"
+   "last_success": "2026-12-10T05:59+09:00"
   },
   {
    "key": "hoyoverse:U5hbdsT9W7",
@@ -4394,7 +4346,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-09T14:46+09:00"
+   "last_success": "2026-12-10T05:59+09:00"
   },
   {
    "key": "lol",
@@ -4404,7 +4356,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-09T14:46+09:00"
+   "last_success": "2026-12-10T05:59+09:00"
   },
   {
    "key": "nikke",
@@ -4414,7 +4366,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-09T14:46+09:00"
+   "last_success": "2026-12-10T05:59+09:00"
   }
  ]
 }
