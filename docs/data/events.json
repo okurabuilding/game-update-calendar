@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T03:26+09:00",
+ "generated_at": "2026-12-09T14:46+09:00",
  "games": [
   {
    "id": "SAZP",
@@ -11,7 +11,7 @@
     "bytes": 8280022985,
     "basis": "Steam の配信データ（Windows・日本語で入るファイルの合計）",
     "official": false,
-    "checked_at": "2026-12-09T03:26+09:00"
+    "checked_at": "2026-12-09T14:46+09:00"
    }
   },
   {
@@ -21,10 +21,10 @@
    "color": "#EF9F27",
    "text_color": "#412402",
    "install": {
-    "bytes": 84278446513,
+    "bytes": 87870563198,
     "basis": "Steam の配信データ（Windows・日本語で入るファイルの合計）",
     "official": false,
-    "checked_at": "2026-12-09T03:26+09:00"
+    "checked_at": "2026-12-09T14:46+09:00"
    }
   },
   {
@@ -37,7 +37,7 @@
     "bytes": 142584992922,
     "basis": "Steam の配信データ（Windows・日本語で入るファイルの合計）",
     "official": false,
-    "checked_at": "2026-12-09T03:26+09:00"
+    "checked_at": "2026-12-09T14:46+09:00"
    }
   },
   {
@@ -50,7 +50,7 @@
     "bytes": 90621933359,
     "basis": "Steam の配信データ（Windows・日本語で入るファイルの合計）",
     "official": false,
-    "checked_at": "2026-12-09T03:26+09:00"
+    "checked_at": "2026-12-09T14:46+09:00"
    }
   },
   {
@@ -60,10 +60,10 @@
    "color": "#712B13",
    "text_color": "#FFFFFF",
    "install": {
-    "bytes": 81380896015,
+    "bytes": 81362532315,
     "basis": "Steam の配信データ（Windows・日本語で入るファイルの合計）",
     "official": false,
-    "checked_at": "2026-12-09T03:26+09:00"
+    "checked_at": "2026-12-09T14:46+09:00"
    }
   },
   {
@@ -73,20 +73,20 @@
    "color": "#0F6E56",
    "text_color": "#FFFFFF",
    "install": {
-    "bytes": 40469786732,
+    "bytes": 40478345431,
     "basis": "Riot の配信データ（日本サーバー・Windows・日本語で入るファイルの合計）",
     "official": false,
     "parts": [
      [
       "ロビー画面",
-      7911985939
+      7920313844
      ],
      [
       "ゲーム本体",
-      32557800793
+      32558031587
      ]
     ],
-    "checked_at": "2026-12-09T03:26+09:00"
+    "checked_at": "2026-12-09T14:46+09:00"
    }
   },
   {
@@ -123,7 +123,7 @@
      ]
     ],
     "version": "Ver.7.2.0",
-    "checked_at": "2026-12-09T03:26+09:00"
+    "checked_at": "2026-12-09T14:46+09:00"
    }
   },
   {
@@ -147,7 +147,7 @@
      ]
     ],
     "version": "Ver.4.7.0",
-    "checked_at": "2026-12-09T03:26+09:00"
+    "checked_at": "2026-12-09T14:46+09:00"
    }
   },
   {
@@ -170,7 +170,7 @@
       2334759467
      ]
     ],
-    "checked_at": "2026-12-09T03:26+09:00",
+    "checked_at": "2026-12-09T14:46+09:00",
     "note": "Steam 版の配信データには音声が含まれていないため、日本語音声の大きさを足しています"
    }
   },
@@ -4072,23 +4072,138 @@
    "id": "lol-26-24",
    "game": "LOL",
    "kind": "patch",
-   "title": "パッチ 26.24",
+   "title": "リーグ・オブ・レジェンド パッチノート 26.24",
    "all_day": true,
    "dl": "yes",
-   "status": "announced",
+   "status": "confirmed",
    "basis": [
     "Riot 公式パッチスケジュール: パッチ 26.24 は 2026/12/09（太平洋時間）",
-    "LoL の定期パッチは Riot クライアントでのダウンロードが必要"
+    "LoL の定期パッチは Riot クライアントでのダウンロードが必要",
+    "Riot 公式データ（Data Dragon）でバージョン 16.24 の配信を確認"
    ],
    "sources": [
     {
      "label": "Riot 公式パッチスケジュール",
      "url": "https://support.riotgames.com/en-us/league-of-legends/gameplay/patch-schedule-league-of-legends"
+    },
+    {
+     "label": "パッチノート（リーグ・オブ・レジェンド パッチノート 26.24）",
+     "url": "https://www.leagueoflegends.com/ja-jp/news/game-updates/league-of-legends-patch-26-24-notes"
     }
    ],
    "source_key": "lol",
    "start": "2026-12-09",
    "note": "日付は Riot 公式の予定日（米国太平洋時間）です。日本サーバーへの配信時刻は公式に告知されません。"
+  },
+  {
+   "id": "steam-2357570-678516939583130275",
+   "game": "OW",
+   "kind": "major",
+   "title": "Overwatch Reign of Talon - Season 6: Chasing Shadows Now Live",
+   "all_day": false,
+   "dl": "yes",
+   "status": "confirmed",
+   "basis": [
+    "Steamのお知らせ（種類: 大型アップデート）",
+    "Steam の公開ビルドが更新されました（ビルドID 26959007、2026/12/09 03:59）"
+   ],
+   "sources": [
+    {
+     "label": "Steamのお知らせ「Overwatch Reign of Talon - Season 6: Ch…」",
+     "url": "https://store.steampowered.com/news/app/2357570/view/678516939583130275"
+    },
+    {
+     "label": "Steam ストアページ",
+     "url": "https://store.steampowered.com/app/2357570/"
+    }
+   ],
+   "source_key": "steam:2357570",
+   "start": "2026-12-09T03:59+09:00",
+   "excerpt": "Begin unraveling a new mystery when Season 6 launches on December 8.The Reign of Talon might be through, but you know how it is in the Over…"
+  },
+  {
+   "id": "steam-2357570-678516281836568619",
+   "game": "OW",
+   "kind": "event",
+   "title": "Welcome to Winter Wanderland",
+   "all_day": false,
+   "dl": "unknown",
+   "status": "announced",
+   "basis": [
+    "Steamのお知らせ（種類: ゲーム内イベント）"
+   ],
+   "sources": [
+    {
+     "label": "Steamのお知らせ「Welcome to Winter Wanderland」",
+     "url": "https://store.steampowered.com/news/app/2357570/view/678516281836568619"
+    }
+   ],
+   "source_key": "steam:2357570",
+   "start": "2026-12-09T06:38+09:00",
+   "end": "2027-01-06T04:00+09:00",
+   "excerpt": "Welcome to Winter WanderlandStep into Hudson's shoes during Winter Wanderland. As the snowy holidays arrive in midtown, help Hudson spread …"
+  },
+  {
+   "id": "steam-2357570-678516304865397861",
+   "game": "OW",
+   "kind": "news",
+   "title": "Shot in the Dark | Hudson Hero Trailer",
+   "all_day": false,
+   "dl": "unknown",
+   "status": "announced",
+   "basis": [
+    "Steamのお知らせ（種類: ニュース）"
+   ],
+   "sources": [
+    {
+     "label": "Steamのお知らせ「Shot in the Dark | Hudson Hero Trailer」",
+     "url": "https://store.steampowered.com/news/app/2357570/view/678516304865397861"
+    }
+   ],
+   "source_key": "steam:2357570",
+   "start": "2026-12-09T06:38+09:00",
+   "excerpt": "Shot in the Dark | Hudson Hero TrailerThe Null Sector invasion may be behind us, but the harm it caused Omnics still lingers on.Join Hudson…"
+  },
+  {
+   "id": "steambuild-570-27245893",
+   "game": "DOTA",
+   "kind": "patch",
+   "title": "クライアント更新",
+   "all_day": false,
+   "dl": "yes",
+   "status": "confirmed",
+   "basis": [
+    "Steam の公開ビルドが更新されました（ビルドID 27245893、2026/12/09 09:33）"
+   ],
+   "sources": [
+    {
+     "label": "Steam ストアページ",
+     "url": "https://store.steampowered.com/app/570/"
+    }
+   ],
+   "source_key": "steambuild",
+   "start": "2026-12-09T09:33+09:00"
+  },
+  {
+   "id": "steam-1364780-668383840418401734",
+   "game": "SF6",
+   "kind": "news",
+   "title": "「エド」、「リリー」、「エドモンド本田」のOutfit 4が登場！12月17日発売！",
+   "all_day": false,
+   "dl": "unknown",
+   "status": "announced",
+   "basis": [
+    "Steamのお知らせ（種類: ニュース）"
+   ],
+   "sources": [
+    {
+     "label": "Steamのお知らせ「「エド」、「リリー」、「エドモンド本田」のOutfit 4が登場！12月17日…」",
+     "url": "https://store.steampowered.com/news/app/1364780/view/668383840418401734"
+    }
+   ],
+   "source_key": "steam:1364780",
+   "start": "2026-12-09T11:00+09:00",
+   "excerpt": "「エド」、「リリー」、「エドモンド本田」のOutfit 4が登場！ 各Outfitのデザイナーコメントと合わせてご紹介。 ■エド エドはクールさと危うさをイメージした水着で登場します！ ■リリー リリーは真珠や貝殻をあしらったマーメイドコアな印象のクロシェ水着。 ポカモガンは海…"
   },
   {
    "id": "hoyo-GI-v7.3",
@@ -4127,7 +4242,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-09T03:26+09:00"
+   "last_success": "2026-12-09T14:46+09:00"
   },
   {
    "key": "steam:3576070",
@@ -4137,7 +4252,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-09T03:26+09:00"
+   "last_success": "2026-12-09T14:46+09:00"
   },
   {
    "key": "steam:2357570",
@@ -4147,7 +4262,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-09T03:26+09:00"
+   "last_success": "2026-12-09T14:46+09:00"
   },
   {
    "key": "steam:1778820",
@@ -4157,7 +4272,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-09T03:26+09:00"
+   "last_success": "2026-12-09T14:46+09:00"
   },
   {
    "key": "steam:1364780",
@@ -4167,7 +4282,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-09T03:26+09:00"
+   "last_success": "2026-12-09T14:46+09:00"
   },
   {
    "key": "steam:570",
@@ -4177,7 +4292,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-09T03:26+09:00"
+   "last_success": "2026-12-09T14:46+09:00"
   },
   {
    "key": "steam:2584990",
@@ -4187,7 +4302,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-09T03:26+09:00"
+   "last_success": "2026-12-09T14:46+09:00"
   },
   {
    "key": "steam:4162040",
@@ -4197,7 +4312,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-09T03:26+09:00"
+   "last_success": "2026-12-09T14:46+09:00"
   },
   {
    "key": "blizzard_ow",
@@ -4207,7 +4322,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-09T03:26+09:00"
+   "last_success": "2026-12-09T14:46+09:00"
   },
   {
    "key": "shadowverse_wb",
@@ -4217,7 +4332,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-09T03:26+09:00"
+   "last_success": "2026-12-09T14:46+09:00"
   },
   {
    "key": "tekken8",
@@ -4227,7 +4342,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-09T03:26+09:00"
+   "last_success": "2026-12-09T14:46+09:00"
   },
   {
    "key": "sf6_official",
@@ -4237,7 +4352,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-09T03:26+09:00"
+   "last_success": "2026-12-09T14:46+09:00"
   },
   {
    "key": "hoyoplay",
@@ -4249,7 +4364,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-09T03:26+09:00"
+   "last_success": "2026-12-09T14:46+09:00"
   },
   {
    "key": "hoyoverse:gopR6Cufr3",
@@ -4259,7 +4374,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-09T03:26+09:00"
+   "last_success": "2026-12-09T14:46+09:00"
   },
   {
    "key": "hoyoverse:4ziysqXOQ8",
@@ -4269,7 +4384,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-09T03:26+09:00"
+   "last_success": "2026-12-09T14:46+09:00"
   },
   {
    "key": "hoyoverse:U5hbdsT9W7",
@@ -4279,7 +4394,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-09T03:26+09:00"
+   "last_success": "2026-12-09T14:46+09:00"
   },
   {
    "key": "lol",
@@ -4289,7 +4404,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-09T03:26+09:00"
+   "last_success": "2026-12-09T14:46+09:00"
   },
   {
    "key": "nikke",
@@ -4299,7 +4414,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-09T03:26+09:00"
+   "last_success": "2026-12-09T14:46+09:00"
   }
  ]
 }
