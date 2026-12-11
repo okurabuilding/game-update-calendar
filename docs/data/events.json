@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T14:53+09:00",
+ "generated_at": "2026-12-12T08:31+09:00",
  "games": [
   {
    "id": "SAZP",
@@ -11,7 +11,7 @@
     "bytes": 8280033817,
     "basis": "Steam の配信データ（Windows・日本語で入るファイルの合計）",
     "official": false,
-    "checked_at": "2026-12-11T14:53+09:00"
+    "checked_at": "2026-12-12T08:31+09:00"
    }
   },
   {
@@ -24,7 +24,7 @@
     "bytes": 87870563198,
     "basis": "Steam の配信データ（Windows・日本語で入るファイルの合計）",
     "official": false,
-    "checked_at": "2026-12-11T14:53+09:00"
+    "checked_at": "2026-12-12T08:31+09:00"
    }
   },
   {
@@ -37,7 +37,7 @@
     "bytes": 142584992922,
     "basis": "Steam の配信データ（Windows・日本語で入るファイルの合計）",
     "official": false,
-    "checked_at": "2026-12-11T14:53+09:00"
+    "checked_at": "2026-12-12T08:31+09:00"
    }
   },
   {
@@ -50,7 +50,7 @@
     "bytes": 90621933359,
     "basis": "Steam の配信データ（Windows・日本語で入るファイルの合計）",
     "official": false,
-    "checked_at": "2026-12-11T14:53+09:00"
+    "checked_at": "2026-12-12T08:31+09:00"
    }
   },
   {
@@ -60,10 +60,10 @@
    "color": "#712B13",
    "text_color": "#FFFFFF",
    "install": {
-    "bytes": 83038713780,
+    "bytes": 83021537756,
     "basis": "Steam の配信データ（Windows・日本語で入るファイルの合計）",
     "official": false,
-    "checked_at": "2026-12-11T14:53+09:00"
+    "checked_at": "2026-12-12T08:31+09:00"
    }
   },
   {
@@ -86,7 +86,7 @@
       32682488855
      ]
     ],
-    "checked_at": "2026-12-11T14:53+09:00"
+    "checked_at": "2026-12-12T08:31+09:00"
    }
   },
   {
@@ -123,7 +123,7 @@
      ]
     ],
     "version": "Ver.7.2.0",
-    "checked_at": "2026-12-11T14:53+09:00"
+    "checked_at": "2026-12-12T08:31+09:00"
    }
   },
   {
@@ -147,7 +147,7 @@
      ]
     ],
     "version": "Ver.4.7.0",
-    "checked_at": "2026-12-11T14:53+09:00"
+    "checked_at": "2026-12-12T08:31+09:00"
    }
   },
   {
@@ -170,7 +170,7 @@
       2334759467
      ]
     ],
-    "checked_at": "2026-12-11T14:53+09:00",
+    "checked_at": "2026-12-12T08:31+09:00",
     "note": "Steam 版の配信データには音声が含まれていないため、日本語音声の大きさを足しています"
    }
   },
@@ -189,34 +189,6 @@
   }
  ],
  "items": [
-  {
-   "id": "steam-3576070-679632688090448517",
-   "game": "SAZP",
-   "kind": "patch",
-   "title": "[08/13] パッチノート",
-   "all_day": false,
-   "dl": "likely",
-   "status": "announced",
-   "basis": [
-    "Steamのお知らせ（種類: ニュース）",
-    "関連する告知:「[Completed] 8/13 定期メンテナンスのお知らせ (UTC 05:00 - 07:30)」",
-    "告知タイトルに記載の日付「8/13 (UTC 05:00 - 07:30)」"
-   ],
-   "sources": [
-    {
-     "label": "Steamのお知らせ「[08/13] パッチノート」",
-     "url": "https://store.steampowered.com/news/app/3576070/view/679632688090448517"
-    },
-    {
-     "label": "Steamのお知らせ「[Completed] 8/13 定期メンテナンスのお知らせ (UTC 05:…」",
-     "url": "https://store.steampowered.com/news/app/3576070/view/679632688090447891"
-    }
-   ],
-   "source_key": "steam:3576070",
-   "start": "2026-08-13T14:00+09:00",
-   "end": "2026-08-13T16:30+09:00",
-   "excerpt": "こんにちは。サドンアタック：ゼロポイントです。本日の定期メンテナンスで適用されたアップデート内容をお知らせいたします。詳細は以下のパッチノートをご確認ください。パッチノート▣ 一般アップデート欧州サーバーの追加マッチング通知機能の追加マッチング成立時、タスクバーのアプリアイコン…"
-  },
   {
    "id": "ow-patch-2026-08-14",
    "game": "OW",
@@ -4108,6 +4080,26 @@
    "start": "2026-12-11T10:52+09:00"
   },
   {
+   "id": "steambuild-570-27328316",
+   "game": "DOTA",
+   "kind": "patch",
+   "title": "クライアント更新",
+   "all_day": false,
+   "dl": "yes",
+   "status": "confirmed",
+   "basis": [
+    "Steam の公開ビルドが更新されました（ビルドID 27328316、2026/12/12 06:23）"
+   ],
+   "sources": [
+    {
+     "label": "Steam ストアページ",
+     "url": "https://store.steampowered.com/app/570/"
+    }
+   ],
+   "source_key": "steambuild",
+   "start": "2026-12-12T06:23+09:00"
+  },
+  {
    "id": "hoyo-GI-v7.3",
    "game": "GI",
    "kind": "major",
@@ -4166,7 +4158,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-11T14:53+09:00"
+   "last_success": "2026-12-12T08:31+09:00"
   },
   {
    "key": "steam:3576070",
@@ -4176,7 +4168,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-11T14:53+09:00"
+   "last_success": "2026-12-12T08:31+09:00"
   },
   {
    "key": "steam:2357570",
@@ -4186,7 +4178,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-11T14:53+09:00"
+   "last_success": "2026-12-12T08:31+09:00"
   },
   {
    "key": "steam:1778820",
@@ -4196,7 +4188,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-11T14:53+09:00"
+   "last_success": "2026-12-12T08:31+09:00"
   },
   {
    "key": "steam:1364780",
@@ -4206,7 +4198,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-11T14:53+09:00"
+   "last_success": "2026-12-12T08:31+09:00"
   },
   {
    "key": "steam:570",
@@ -4216,7 +4208,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-11T14:53+09:00"
+   "last_success": "2026-12-12T08:31+09:00"
   },
   {
    "key": "steam:2584990",
@@ -4226,7 +4218,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-11T14:53+09:00"
+   "last_success": "2026-12-12T08:31+09:00"
   },
   {
    "key": "steam:4162040",
@@ -4236,7 +4228,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-11T14:53+09:00"
+   "last_success": "2026-12-12T08:31+09:00"
   },
   {
    "key": "blizzard_ow",
@@ -4246,7 +4238,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-11T14:53+09:00"
+   "last_success": "2026-12-12T08:31+09:00"
   },
   {
    "key": "shadowverse_wb",
@@ -4256,7 +4248,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-11T14:53+09:00"
+   "last_success": "2026-12-12T08:31+09:00"
   },
   {
    "key": "tekken8",
@@ -4266,7 +4258,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-11T14:53+09:00"
+   "last_success": "2026-12-12T08:31+09:00"
   },
   {
    "key": "sf6_official",
@@ -4276,7 +4268,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-11T14:53+09:00"
+   "last_success": "2026-12-12T08:31+09:00"
   },
   {
    "key": "hoyoplay",
@@ -4288,7 +4280,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-11T14:53+09:00"
+   "last_success": "2026-12-12T08:31+09:00"
   },
   {
    "key": "hoyoverse:gopR6Cufr3",
@@ -4298,7 +4290,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-11T14:53+09:00"
+   "last_success": "2026-12-12T08:31+09:00"
   },
   {
    "key": "hoyoverse:4ziysqXOQ8",
@@ -4308,7 +4300,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-11T14:53+09:00"
+   "last_success": "2026-12-12T08:31+09:00"
   },
   {
    "key": "hoyoverse:U5hbdsT9W7",
@@ -4318,7 +4310,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-11T14:53+09:00"
+   "last_success": "2026-12-12T08:31+09:00"
   },
   {
    "key": "lol",
@@ -4328,7 +4320,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-11T14:53+09:00"
+   "last_success": "2026-12-12T08:31+09:00"
   },
   {
    "key": "nikke",
@@ -4338,7 +4330,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-11T14:53+09:00"
+   "last_success": "2026-12-12T08:31+09:00"
   }
  ]
 }
