@@ -48,7 +48,7 @@
      "first_seen": "2026-12-10T18:38+09:00"
     }
    ],
-   "checked_at": "2026-12-14T23:06+09:00",
+   "checked_at": "2026-12-15T21:00+09:00",
    "origin": "SteamCMD"
   },
   "2357570": {
@@ -84,7 +84,7 @@
      "first_seen": "2026-12-09T14:46+09:00"
     }
    ],
-   "checked_at": "2026-12-14T23:06+09:00",
+   "checked_at": "2026-12-15T21:00+09:00",
    "origin": "SteamCMD"
   },
   "1778820": {
@@ -105,7 +105,7 @@
      "first_seen": "2026-11-20T11:19+09:00"
     }
    ],
-   "checked_at": "2026-12-14T23:06+09:00",
+   "checked_at": "2026-12-15T21:00+09:00",
    "origin": "SteamCMD"
   },
   "1364780": {
@@ -121,7 +121,7 @@
      "first_seen": "2026-10-13T12:33+09:00"
     }
    ],
-   "checked_at": "2026-12-14T23:06+09:00",
+   "checked_at": "2026-12-15T21:00+09:00",
    "origin": "SteamCMD"
   },
   "570": {
@@ -385,9 +385,14 @@
      "buildid": 27368621,
      "timeupdated": 1797231624,
      "first_seen": "2026-12-14T23:06+09:00"
+    },
+    {
+     "buildid": 27397758,
+     "timeupdated": 1797296898,
+     "first_seen": "2026-12-15T21:00+09:00"
     }
    ],
-   "checked_at": "2026-12-14T23:06+09:00",
+   "checked_at": "2026-12-15T21:00+09:00",
    "origin": "SteamCMD"
   },
   "2584990": {
@@ -418,7 +423,7 @@
      "first_seen": "2026-12-03T00:07+09:00"
     }
    ],
-   "checked_at": "2026-12-14T23:06+09:00",
+   "checked_at": "2026-12-15T21:00+09:00",
    "origin": "SteamCMD"
   },
   "4162040": {
@@ -449,7 +454,7 @@
      "first_seen": "2026-12-03T00:07+09:00"
     }
    ],
-   "checked_at": "2026-12-14T23:06+09:00",
+   "checked_at": "2026-12-15T21:00+09:00",
    "origin": "SteamCMD"
   }
  },
@@ -472,7 +477,7 @@
     },
     "7.3.0": {
      "first_seen": "2026-12-14T23:06+09:00",
-     "last_seen": "2026-12-14T23:06+09:00"
+     "last_seen": "2026-12-15T21:00+09:00"
     }
    }
   },
@@ -523,58 +528,58 @@
  },
  "source_status": {
   "steambuild": {
-   "last_success": "2026-12-14T23:06+09:00"
+   "last_success": "2026-12-15T21:00+09:00"
   },
   "steam:3576070": {
-   "last_success": "2026-12-14T23:06+09:00"
+   "last_success": "2026-12-15T21:00+09:00"
   },
   "steam:2357570": {
-   "last_success": "2026-12-14T23:06+09:00"
+   "last_success": "2026-12-15T21:00+09:00"
   },
   "steam:1778820": {
-   "last_success": "2026-12-14T23:06+09:00"
+   "last_success": "2026-12-15T21:00+09:00"
   },
   "steam:1364780": {
-   "last_success": "2026-12-14T23:06+09:00"
+   "last_success": "2026-12-15T21:00+09:00"
   },
   "steam:570": {
-   "last_success": "2026-12-14T23:06+09:00"
+   "last_success": "2026-12-15T21:00+09:00"
   },
   "steam:2584990": {
-   "last_success": "2026-12-14T23:06+09:00"
+   "last_success": "2026-12-15T21:00+09:00"
   },
   "steam:4162040": {
-   "last_success": "2026-12-14T23:06+09:00"
+   "last_success": "2026-12-15T21:00+09:00"
   },
   "hoyoplay": {
-   "last_success": "2026-12-14T23:06+09:00"
+   "last_success": "2026-12-15T21:00+09:00"
   },
   "hoyoverse:gopR6Cufr3": {
-   "last_success": "2026-12-14T23:06+09:00"
+   "last_success": "2026-12-15T21:00+09:00"
   },
   "hoyoverse:4ziysqXOQ8": {
-   "last_success": "2026-12-14T23:06+09:00"
+   "last_success": "2026-12-15T21:00+09:00"
   },
   "hoyoverse:U5hbdsT9W7": {
-   "last_success": "2026-12-14T23:06+09:00"
+   "last_success": "2026-12-15T21:00+09:00"
   },
   "lol": {
-   "last_success": "2026-12-14T23:06+09:00"
+   "last_success": "2026-12-15T21:00+09:00"
   },
   "nikke": {
-   "last_success": "2026-12-14T23:06+09:00"
+   "last_success": "2026-12-15T21:00+09:00"
   },
   "blizzard_ow": {
-   "last_success": "2026-12-14T23:06+09:00"
+   "last_success": "2026-12-15T21:00+09:00"
   },
   "shadowverse_wb": {
-   "last_success": "2026-12-14T23:06+09:00"
+   "last_success": "2026-12-15T21:00+09:00"
   },
   "tekken8": {
-   "last_success": "2026-12-14T23:06+09:00"
+   "last_success": "2026-12-15T21:00+09:00"
   },
   "sf6_official": {
-   "last_success": "2026-12-14T23:06+09:00"
+   "last_success": "2026-12-15T21:00+09:00"
   }
  },
  "install_size": {
@@ -586,7 +591,7 @@
     ]
    ],
    "from": "steam",
-   "checked_at": "2026-12-14T23:06+09:00"
+   "checked_at": "2026-12-15T21:00+09:00"
   },
   "OW": {
    "parts": [
@@ -596,7 +601,7 @@
     ]
    ],
    "from": "steam",
-   "checked_at": "2026-12-14T23:06+09:00"
+   "checked_at": "2026-12-15T21:00+09:00"
   },
   "T8": {
    "parts": [
@@ -606,7 +611,7 @@
     ]
    ],
    "from": "steam",
-   "checked_at": "2026-12-14T23:06+09:00"
+   "checked_at": "2026-12-15T21:00+09:00"
   },
   "SF6": {
    "parts": [
@@ -616,17 +621,17 @@
     ]
    ],
    "from": "steam",
-   "checked_at": "2026-12-14T23:06+09:00"
+   "checked_at": "2026-12-15T21:00+09:00"
   },
   "DOTA": {
    "parts": [
     [
      "本体",
-     83038260963
+     83048004867
     ]
    ],
    "from": "steam",
-   "checked_at": "2026-12-14T23:06+09:00"
+   "checked_at": "2026-12-15T21:00+09:00"
   },
   "LOL": {
    "parts": [
@@ -654,7 +659,7 @@
     ]
    },
    "from": "riot",
-   "checked_at": "2026-12-14T23:06+09:00"
+   "checked_at": "2026-12-15T21:00+09:00"
   },
   "SVWB": {
    "parts": [
@@ -678,7 +683,7 @@
    ],
    "version": "Ver.7.2.0",
    "from": "hoyoplay",
-   "checked_at": "2026-12-14T23:06+09:00"
+   "checked_at": "2026-12-15T21:00+09:00"
   },
   "HSR": {
    "parts": [
@@ -693,7 +698,7 @@
    ],
    "version": "Ver.4.7.0",
    "from": "hoyoplay",
-   "checked_at": "2026-12-14T23:06+09:00"
+   "checked_at": "2026-12-15T21:00+09:00"
   },
   "ZZZ": {
    "parts": [
@@ -707,7 +712,7 @@
     ]
    ],
    "from": "steam+hoyo_voice",
-   "checked_at": "2026-12-14T23:06+09:00"
+   "checked_at": "2026-12-15T21:00+09:00"
   },
   "NIKKE": {
    "parts": [
