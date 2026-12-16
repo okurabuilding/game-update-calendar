@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T21:00+09:00",
+ "generated_at": "2026-12-16T14:57+09:00",
  "games": [
   {
    "id": "SAZP",
@@ -11,7 +11,7 @@
     "bytes": 8280033817,
     "basis": "Steam の配信データ（Windows・日本語で入るファイルの合計）",
     "official": false,
-    "checked_at": "2026-12-15T21:00+09:00"
+    "checked_at": "2026-12-16T14:57+09:00"
    }
   },
   {
@@ -24,7 +24,7 @@
     "bytes": 87870563198,
     "basis": "Steam の配信データ（Windows・日本語で入るファイルの合計）",
     "official": false,
-    "checked_at": "2026-12-15T21:00+09:00"
+    "checked_at": "2026-12-16T14:57+09:00"
    }
   },
   {
@@ -37,7 +37,7 @@
     "bytes": 142584992922,
     "basis": "Steam の配信データ（Windows・日本語で入るファイルの合計）",
     "official": false,
-    "checked_at": "2026-12-15T21:00+09:00"
+    "checked_at": "2026-12-16T14:57+09:00"
    }
   },
   {
@@ -50,7 +50,7 @@
     "bytes": 90621933359,
     "basis": "Steam の配信データ（Windows・日本語で入るファイルの合計）",
     "official": false,
-    "checked_at": "2026-12-15T21:00+09:00"
+    "checked_at": "2026-12-16T14:57+09:00"
    }
   },
   {
@@ -60,10 +60,10 @@
    "color": "#712B13",
    "text_color": "#FFFFFF",
    "install": {
-    "bytes": 83048004867,
+    "bytes": 83077456410,
     "basis": "Steam の配信データ（Windows・日本語で入るファイルの合計）",
     "official": false,
-    "checked_at": "2026-12-15T21:00+09:00"
+    "checked_at": "2026-12-16T14:57+09:00"
    }
   },
   {
@@ -73,20 +73,20 @@
    "color": "#0F6E56",
    "text_color": "#FFFFFF",
    "install": {
-    "bytes": 40602803911,
+    "bytes": 40602804366,
     "basis": "Riot の配信データ（日本サーバー・Windows・日本語で入るファイルの合計）",
     "official": false,
     "parts": [
      [
       "ロビー画面",
-      7920315056
+      7920315511
      ],
      [
       "ゲーム本体",
       32682488855
      ]
     ],
-    "checked_at": "2026-12-15T21:00+09:00"
+    "checked_at": "2026-12-16T14:57+09:00"
    }
   },
   {
@@ -109,21 +109,21 @@
    "color": "#3B6D11",
    "text_color": "#FFFFFF",
    "install": {
-    "bytes": 153072637231,
+    "bytes": 160633217637,
     "basis": "HoYoPlay（公式ランチャー）の配信データ（本体＋日本語音声）",
     "official": false,
     "parts": [
      [
       "本体",
-      135834094560
+      142786177719
      ],
      [
       "日本語音声",
-      17238542671
+      17847039918
      ]
     ],
-    "version": "Ver.7.2.0",
-    "checked_at": "2026-12-15T21:00+09:00"
+    "version": "Ver.7.3.0",
+    "checked_at": "2026-12-16T14:57+09:00"
    }
   },
   {
@@ -147,7 +147,7 @@
      ]
     ],
     "version": "Ver.4.7.0",
-    "checked_at": "2026-12-15T21:00+09:00"
+    "checked_at": "2026-12-16T14:57+09:00"
    }
   },
   {
@@ -170,7 +170,7 @@
       2334759467
      ]
     ],
-    "checked_at": "2026-12-15T21:00+09:00",
+    "checked_at": "2026-12-16T14:57+09:00",
     "note": "Steam 版の配信データには音声が含まれていないため、日本語音声の大きさを足しています"
    }
   },
@@ -326,33 +326,6 @@
    "start": "2026-08-24T15:00+09:00",
    "end": "2026-08-26T07:00+09:00",
    "size": "約7.44GB（公式告知・PC）"
-  },
-  {
-   "id": "lol-26-17",
-   "game": "LOL",
-   "kind": "patch",
-   "title": "パッチノート 26.17",
-   "all_day": true,
-   "dl": "yes",
-   "status": "confirmed",
-   "basis": [
-    "Riot 公式パッチスケジュール: パッチ 26.17 は 2026/08/26（太平洋時間）",
-    "LoL の定期パッチは Riot クライアントでのダウンロードが必要",
-    "Riot 公式データ（Data Dragon）でバージョン 16.17 の配信を確認"
-   ],
-   "sources": [
-    {
-     "label": "Riot 公式パッチスケジュール",
-     "url": "https://support.riotgames.com/en-us/league-of-legends/gameplay/patch-schedule-league-of-legends"
-    },
-    {
-     "label": "パッチノート（パッチノート 26.17）",
-     "url": "https://www.leagueoflegends.com/ja-jp/news/game-updates/league-of-legends-patch-26-17-notes"
-    }
-   ],
-   "source_key": "lol",
-   "start": "2026-08-26",
-   "note": "日付は Riot 公式の予定日（米国太平洋時間）です。日本サーバーへの配信時刻は公式に告知されません。"
   },
   {
    "id": "hoyo-HSR-v4.5",
@@ -709,33 +682,6 @@
    "source_key": "steam:4162040",
    "start": "2026-09-09T07:06+09:00",
    "excerpt": "親愛なるプロキシ様へ Ver.3.2「秘密と、過去と、彼女たちと」のアップデート詳細と補償内容は以下となります。 【アップデート開始日時】 2026/09/09 07:00（JST） アップデートの所要時間は約5時間と予想されます。 【補償詳細】 • メンテナンスに伴う補償 補…"
-  },
-  {
-   "id": "lol-26-18",
-   "game": "LOL",
-   "kind": "patch",
-   "title": "リーグ・オブ・レジェンド パッチノート 26.18",
-   "all_day": true,
-   "dl": "yes",
-   "status": "confirmed",
-   "basis": [
-    "Riot 公式パッチスケジュール: パッチ 26.18 は 2026/09/10（太平洋時間）",
-    "LoL の定期パッチは Riot クライアントでのダウンロードが必要",
-    "Riot 公式データ（Data Dragon）でバージョン 16.18 の配信を確認"
-   ],
-   "sources": [
-    {
-     "label": "Riot 公式パッチスケジュール",
-     "url": "https://support.riotgames.com/en-us/league-of-legends/gameplay/patch-schedule-league-of-legends"
-    },
-    {
-     "label": "パッチノート（リーグ・オブ・レジェンド パッチノート 26.18）",
-     "url": "https://www.leagueoflegends.com/ja-jp/news/game-updates/league-of-legends-patch-26-18-notes"
-    }
-   ],
-   "source_key": "lol",
-   "start": "2026-09-10",
-   "note": "日付は Riot 公式の予定日（米国太平洋時間）です。日本サーバーへの配信時刻は公式に告知されません。"
   },
   {
    "id": "tk8-v3.02.02",
@@ -1111,33 +1057,6 @@
    "excerpt": "皆さん、こんにちは。サドンアタック：ゼロポイントです。 多くのユーザー様からご要望いただいておりましたフレーム性能改善のため、\\[DirectX 12の適用]に向けたR&Dを継続的に準備してまいりました。 その成果をいち早く皆様にお届けするため、9/22(火) 14:00よりS…"
   },
   {
-   "id": "lol-26-19",
-   "game": "LOL",
-   "kind": "patch",
-   "title": "パッチノート 26.19",
-   "all_day": true,
-   "dl": "yes",
-   "status": "confirmed",
-   "basis": [
-    "Riot 公式パッチスケジュール: パッチ 26.19 は 2026/09/23（太平洋時間）",
-    "LoL の定期パッチは Riot クライアントでのダウンロードが必要",
-    "Riot 公式データ（Data Dragon）でバージョン 16.19 の配信を確認"
-   ],
-   "sources": [
-    {
-     "label": "Riot 公式パッチスケジュール",
-     "url": "https://support.riotgames.com/en-us/league-of-legends/gameplay/patch-schedule-league-of-legends"
-    },
-    {
-     "label": "パッチノート（パッチノート 26.19）",
-     "url": "https://www.leagueoflegends.com/ja-jp/news/game-updates/league-of-legends-patch-26-19-notes"
-    }
-   ],
-   "source_key": "lol",
-   "start": "2026-09-23",
-   "note": "日付は Riot 公式の予定日（米国太平洋時間）です。日本サーバーへの配信時刻は公式に告知されません。"
-  },
-  {
    "id": "ow-patch-2026-09-22",
    "game": "OW",
    "kind": "patch",
@@ -1174,7 +1093,7 @@
    "basis": [
     "公式告知: 2026/09/23 06:00 (UTC+8) からバージョンアップメンテナンス（日本時間 2026/09/23 07:00）",
     "バージョンアップではゲームクライアントの更新（ダウンロード）が必要",
-    "公式ランチャー（HoYoPlay）の配信バージョン（7.2.0）から、配信済みであることを確認"
+    "公式ランチャー（HoYoPlay）の配信バージョン（7.3.0）から、配信済みであることを確認"
    ],
    "sources": [
     {
@@ -1421,33 +1340,6 @@
    ],
    "source_key": "steambuild",
    "start": "2026-10-06T05:30+09:00"
-  },
-  {
-   "id": "lol-26-20",
-   "game": "LOL",
-   "kind": "patch",
-   "title": "リーグ・オブ・レジェンド パッチノート 26.20",
-   "all_day": true,
-   "dl": "yes",
-   "status": "confirmed",
-   "basis": [
-    "Riot 公式パッチスケジュール: パッチ 26.20 は 2026/10/07（太平洋時間）",
-    "LoL の定期パッチは Riot クライアントでのダウンロードが必要",
-    "Riot 公式データ（Data Dragon）でバージョン 16.20 の配信を確認"
-   ],
-   "sources": [
-    {
-     "label": "Riot 公式パッチスケジュール",
-     "url": "https://support.riotgames.com/en-us/league-of-legends/gameplay/patch-schedule-league-of-legends"
-    },
-    {
-     "label": "パッチノート（リーグ・オブ・レジェンド パッチノート 26.20）",
-     "url": "https://www.leagueoflegends.com/ja-jp/news/game-updates/league-of-legends-patch-26-20-notes"
-    }
-   ],
-   "source_key": "lol",
-   "start": "2026-10-07",
-   "note": "日付は Riot 公式の予定日（米国太平洋時間）です。日本サーバーへの配信時刻は公式に告知されません。"
   },
   {
    "id": "steam-1778820-685266627108800653",
@@ -1961,33 +1853,6 @@
    "start": "2026-10-20T05:41+09:00"
   },
   {
-   "id": "lol-26-21",
-   "game": "LOL",
-   "kind": "patch",
-   "title": "パッチノート 26.21",
-   "all_day": true,
-   "dl": "yes",
-   "status": "confirmed",
-   "basis": [
-    "Riot 公式パッチスケジュール: パッチ 26.21 は 2026/10/21（太平洋時間）",
-    "LoL の定期パッチは Riot クライアントでのダウンロードが必要",
-    "Riot 公式データ（Data Dragon）でバージョン 16.21 の配信を確認"
-   ],
-   "sources": [
-    {
-     "label": "Riot 公式パッチスケジュール",
-     "url": "https://support.riotgames.com/en-us/league-of-legends/gameplay/patch-schedule-league-of-legends"
-    },
-    {
-     "label": "パッチノート（パッチノート 26.21）",
-     "url": "https://www.leagueoflegends.com/ja-jp/news/game-updates/league-of-legends-patch-26-21-notes"
-    }
-   ],
-   "source_key": "lol",
-   "start": "2026-10-21",
-   "note": "日付は Riot 公式の予定日（米国太平洋時間）です。日本サーバーへの配信時刻は公式に告知されません。"
-  },
-  {
    "id": "ow-patch-2026-10-20",
    "game": "OW",
    "kind": "patch",
@@ -2386,33 +2251,6 @@
    "start": "2026-11-03T10:50+09:00"
   },
   {
-   "id": "lol-26-22",
-   "game": "LOL",
-   "kind": "patch",
-   "title": "リーグ・オブ・レジェンド パッチノート 26.22",
-   "all_day": true,
-   "dl": "yes",
-   "status": "confirmed",
-   "basis": [
-    "Riot 公式パッチスケジュール: パッチ 26.22 は 2026/11/04（太平洋時間）",
-    "LoL の定期パッチは Riot クライアントでのダウンロードが必要",
-    "Riot 公式データ（Data Dragon）でバージョン 16.22 の配信を確認"
-   ],
-   "sources": [
-    {
-     "label": "Riot 公式パッチスケジュール",
-     "url": "https://support.riotgames.com/en-us/league-of-legends/gameplay/patch-schedule-league-of-legends"
-    },
-    {
-     "label": "パッチノート（リーグ・オブ・レジェンド パッチノート 26.22）",
-     "url": "https://www.leagueoflegends.com/ja-jp/news/game-updates/league-of-legends-patch-26-22-notes"
-    }
-   ],
-   "source_key": "lol",
-   "start": "2026-11-04",
-   "note": "日付は Riot 公式の予定日（米国太平洋時間）です。日本サーバーへの配信時刻は公式に告知されません。"
-  },
-  {
    "id": "ow-patch-2026-11-03",
    "game": "OW",
    "kind": "patch",
@@ -2512,7 +2350,7 @@
    "basis": [
     "公式告知: 2026/11/04 06:00 (UTC+8) からバージョンアップメンテナンス（日本時間 2026/11/04 07:00）",
     "バージョンアップではゲームクライアントの更新（ダウンロード）が必要",
-    "公式ランチャー（HoYoPlay）の配信バージョン（7.2.0）から、配信済みであることを確認"
+    "公式ランチャー（HoYoPlay）の配信バージョン（7.3.0）から、配信済みであることを確認"
    ],
    "sources": [
     {
@@ -2527,7 +2365,7 @@
    "source_key": "hoyoverse:gopR6Cufr3",
    "start": "2026-11-04T07:00+09:00",
    "end": "2026-11-04T12:00+09:00",
-   "size": "約7.9GB（PC・Ver.7.1から更新・本体＋日本語音声）",
+   "size": "約8GB（公式告知の事前ダウンロード容量・PC）",
    "excerpt": "親愛なる旅人さんへ 2026/11/04 06:00 (UTC+8)よりバージョンアップに伴うメンテナンスを実施いたします。メンテナンス終了後、最新のVer.7.2「終焉へ墜ちる時」に更新されます。 ただいまVer.7.2の事前ダウンロードが可能です。ゲームの一部アップデートリ…"
   },
   {
@@ -2992,33 +2830,6 @@
    ],
    "source_key": "steambuild",
    "start": "2026-11-17T10:23+09:00"
-  },
-  {
-   "id": "lol-26-23",
-   "game": "LOL",
-   "kind": "patch",
-   "title": "リーグ・オブ・レジェンド パッチノート 26.23",
-   "all_day": true,
-   "dl": "yes",
-   "status": "confirmed",
-   "basis": [
-    "Riot 公式パッチスケジュール: パッチ 26.23 は 2026/11/18（太平洋時間）",
-    "LoL の定期パッチは Riot クライアントでのダウンロードが必要",
-    "Riot 公式データ（Data Dragon）でバージョン 16.23 の配信を確認"
-   ],
-   "sources": [
-    {
-     "label": "Riot 公式パッチスケジュール",
-     "url": "https://support.riotgames.com/en-us/league-of-legends/gameplay/patch-schedule-league-of-legends"
-    },
-    {
-     "label": "パッチノート（リーグ・オブ・レジェンド パッチノート 26.23）",
-     "url": "https://www.leagueoflegends.com/ja-jp/news/game-updates/league-of-legends-patch-26-23-notes"
-    }
-   ],
-   "source_key": "lol",
-   "start": "2026-11-18",
-   "note": "日付は Riot 公式の予定日（米国太平洋時間）です。日本サーバーへの配信時刻は公式に告知されません。"
   },
   {
    "id": "nikke-4a0d890ca6701a4a05aa58aa0c8356d329e4",
@@ -3827,33 +3638,6 @@
    "excerpt": "皆さん、こんにちは。サドンアタック：ゼロポイントです。安定したゲームサービスを提供するため、マッチング改善に関するメンテナンスを実施いたします。詳細は下記をご確認ください。メンテナンス期間12/10(木) 14:00 ～ 15:30 (JST)メンテナンス時間は状況により変更さ…"
   },
   {
-   "id": "lol-26-24",
-   "game": "LOL",
-   "kind": "patch",
-   "title": "リーグ・オブ・レジェンド パッチノート 26.24",
-   "all_day": true,
-   "dl": "yes",
-   "status": "confirmed",
-   "basis": [
-    "Riot 公式パッチスケジュール: パッチ 26.24 は 2026/12/09（太平洋時間）",
-    "LoL の定期パッチは Riot クライアントでのダウンロードが必要",
-    "Riot 公式データ（Data Dragon）でバージョン 16.24 の配信を確認"
-   ],
-   "sources": [
-    {
-     "label": "Riot 公式パッチスケジュール",
-     "url": "https://support.riotgames.com/en-us/league-of-legends/gameplay/patch-schedule-league-of-legends"
-    },
-    {
-     "label": "パッチノート（リーグ・オブ・レジェンド パッチノート 26.24）",
-     "url": "https://www.leagueoflegends.com/ja-jp/news/game-updates/league-of-legends-patch-26-24-notes"
-    }
-   ],
-   "source_key": "lol",
-   "start": "2026-12-09",
-   "note": "日付は Riot 公式の予定日（米国太平洋時間）です。日本サーバーへの配信時刻は公式に告知されません。"
-  },
-  {
    "id": "ow-patch-2026-12-08",
    "game": "OW",
    "kind": "major",
@@ -4138,6 +3922,10 @@
      "url": "https://www.hoyolab.com/article/47787792"
     },
     {
+     "label": "HoYoLAB「Ver.7.3「彼女が愛する世界」正式リリース」",
+     "url": "https://www.hoyolab.com/article/47807626"
+    },
+    {
      "label": "HoYoLAB「【原神】Ver.7.3「彼女が愛する世界」イベントまとめ」",
      "url": "https://www.hoyolab.com/article/47663960"
     }
@@ -4145,7 +3933,7 @@
    "source_key": "hoyoverse:gopR6Cufr3",
    "start": "2026-12-14T12:10+09:00",
    "end": "2026-12-16T07:00+09:00",
-   "size": "約10.4GB（PC・Ver.7.2から更新・本体＋日本語音声）"
+   "size": "約10GB（公式告知・PC）"
   },
   {
    "id": "steambuild-570-27368621",
@@ -4194,15 +3982,20 @@
    "title": "Ver.7.3「彼女が愛する世界」バージョンアップ",
    "all_day": false,
    "dl": "yes",
-   "status": "scheduled",
+   "status": "confirmed",
    "basis": [
     "公式告知: 2026/12/16 06:00 (UTC+8) からバージョンアップメンテナンス（日本時間 2026/12/16 07:00）",
-    "バージョンアップではゲームクライアントの更新（ダウンロード）が必要"
+    "バージョンアップではゲームクライアントの更新（ダウンロード）が必要",
+    "公式ランチャー（HoYoPlay）の配信バージョン（7.3.0）から、配信済みであることを確認"
    ],
    "sources": [
     {
      "label": "HoYoLAB「Ver.7.3バージョンアップのお知らせ」",
      "url": "https://www.hoyolab.com/article/47787792"
+    },
+    {
+     "label": "HoYoLAB「Ver.7.3「彼女が愛する世界」正式リリース」",
+     "url": "https://www.hoyolab.com/article/47807626"
     },
     {
      "label": "HoYoLAB「【原神】Ver.7.3「彼女が愛する世界」イベントまとめ」",
@@ -4212,8 +4005,28 @@
    "source_key": "hoyoverse:gopR6Cufr3",
    "start": "2026-12-16T07:00+09:00",
    "end": "2026-12-16T12:00+09:00",
-   "size": "約10GB（公式告知の事前ダウンロード容量・PC）",
+   "size": "約10.4GB（PC・Ver.7.2から更新・本体＋日本語音声）",
    "excerpt": "親愛なる旅人さんへ 2026/12/16 06:00 (UTC+8)よりバージョンアップに伴うメンテナンスを実施いたします。メンテナンス終了後、最新バージョンVer.7.3「彼女が愛する世界」に更新されます。 ただいまVer.7.3の事前ダウンロードが可能です。ゲームの一部アッ…"
+  },
+  {
+   "id": "steambuild-570-27428287",
+   "game": "DOTA",
+   "kind": "patch",
+   "title": "クライアント更新",
+   "all_day": false,
+   "dl": "yes",
+   "status": "confirmed",
+   "basis": [
+    "Steam の公開ビルドが更新されました（ビルドID 27428287、2026/12/16 09:55）"
+   ],
+   "sources": [
+    {
+     "label": "Steam ストアページ",
+     "url": "https://store.steampowered.com/app/570/"
+    }
+   ],
+   "source_key": "steambuild",
+   "start": "2026-12-16T09:55+09:00"
   },
   {
    "id": "sf6-mainte20261217",
@@ -4286,6 +4099,50 @@
    "excerpt": "いつもご利用いただきありがとうございます。 「Shadowverse: Worlds Beyond」運営事務局です。 新カードパック追加などの更新のため、下記の時間帯にメンテナンスを実施いたします。 メンテナンス期間 2026/12/24 14:00 ~ 17:00 メンテナン…"
   },
   {
+   "id": "lol-27-1",
+   "game": "LOL",
+   "kind": "patch",
+   "title": "パッチ 27.1",
+   "all_day": true,
+   "dl": "yes",
+   "status": "scheduled",
+   "basis": [
+    "Riot 公式パッチスケジュール: パッチ 27.01 は 2027/01/06（太平洋時間）",
+    "LoL の定期パッチは Riot クライアントでのダウンロードが必要"
+   ],
+   "sources": [
+    {
+     "label": "Riot 公式パッチスケジュール",
+     "url": "https://support.riotgames.com/en-us/league-of-legends/gameplay/patch-schedule-league-of-legends"
+    }
+   ],
+   "source_key": "lol",
+   "start": "2027-01-06",
+   "note": "日付は Riot 公式の予定日（米国太平洋時間）です。日本サーバーへの配信時刻は公式に告知されません。"
+  },
+  {
+   "id": "lol-27-2",
+   "game": "LOL",
+   "kind": "patch",
+   "title": "パッチ 27.2",
+   "all_day": true,
+   "dl": "yes",
+   "status": "scheduled",
+   "basis": [
+    "Riot 公式パッチスケジュール: パッチ 27.02 は 2027/01/26（太平洋時間）",
+    "LoL の定期パッチは Riot クライアントでのダウンロードが必要"
+   ],
+   "sources": [
+    {
+     "label": "Riot 公式パッチスケジュール",
+     "url": "https://support.riotgames.com/en-us/league-of-legends/gameplay/patch-schedule-league-of-legends"
+    }
+   ],
+   "source_key": "lol",
+   "start": "2027-01-26",
+   "note": "日付は Riot 公式の予定日（米国太平洋時間）です。日本サーバーへの配信時刻は公式に告知されません。"
+  },
+  {
    "id": "steam-1364780-692028372031636404",
    "game": "SF6",
    "kind": "major",
@@ -4306,6 +4163,292 @@
    "source_key": "steam:1364780",
    "start": "2027-01-26",
    "excerpt": "プレミアムハート「ティファ」27年1月26日配信！「FFVII リメイクシリーズ」からストリートファイターの世界に参戦！ザンガン流格闘術を駆使したスピーディーな接近戦と、魔法マテリアを用いた柔軟な立ち回りに優れている。※ティファはキャラクター単体をファイターコインで購入可能な他…"
+  },
+  {
+   "id": "lol-27-3",
+   "game": "LOL",
+   "kind": "patch",
+   "title": "パッチ 27.3",
+   "all_day": true,
+   "dl": "yes",
+   "status": "scheduled",
+   "basis": [
+    "Riot 公式パッチスケジュール: パッチ 27.03 は 2027/02/09（太平洋時間）",
+    "LoL の定期パッチは Riot クライアントでのダウンロードが必要"
+   ],
+   "sources": [
+    {
+     "label": "Riot 公式パッチスケジュール",
+     "url": "https://support.riotgames.com/en-us/league-of-legends/gameplay/patch-schedule-league-of-legends"
+    }
+   ],
+   "source_key": "lol",
+   "start": "2027-02-09",
+   "note": "日付は Riot 公式の予定日（米国太平洋時間）です。日本サーバーへの配信時刻は公式に告知されません。"
+  },
+  {
+   "id": "lol-27-4",
+   "game": "LOL",
+   "kind": "patch",
+   "title": "パッチ 27.4",
+   "all_day": true,
+   "dl": "yes",
+   "status": "scheduled",
+   "basis": [
+    "Riot 公式パッチスケジュール: パッチ 27.04 は 2027/02/23（太平洋時間）",
+    "LoL の定期パッチは Riot クライアントでのダウンロードが必要"
+   ],
+   "sources": [
+    {
+     "label": "Riot 公式パッチスケジュール",
+     "url": "https://support.riotgames.com/en-us/league-of-legends/gameplay/patch-schedule-league-of-legends"
+    }
+   ],
+   "source_key": "lol",
+   "start": "2027-02-23",
+   "note": "日付は Riot 公式の予定日（米国太平洋時間）です。日本サーバーへの配信時刻は公式に告知されません。"
+  },
+  {
+   "id": "lol-27-5",
+   "game": "LOL",
+   "kind": "patch",
+   "title": "パッチ 27.5",
+   "all_day": true,
+   "dl": "yes",
+   "status": "scheduled",
+   "basis": [
+    "Riot 公式パッチスケジュール: パッチ 27.05 は 2027/03/09（太平洋時間）",
+    "LoL の定期パッチは Riot クライアントでのダウンロードが必要"
+   ],
+   "sources": [
+    {
+     "label": "Riot 公式パッチスケジュール",
+     "url": "https://support.riotgames.com/en-us/league-of-legends/gameplay/patch-schedule-league-of-legends"
+    }
+   ],
+   "source_key": "lol",
+   "start": "2027-03-09",
+   "note": "日付は Riot 公式の予定日（米国太平洋時間）です。日本サーバーへの配信時刻は公式に告知されません。"
+  },
+  {
+   "id": "lol-27-6",
+   "game": "LOL",
+   "kind": "patch",
+   "title": "パッチ 27.6",
+   "all_day": true,
+   "dl": "yes",
+   "status": "scheduled",
+   "basis": [
+    "Riot 公式パッチスケジュール: パッチ 27.06 は 2027/03/23（太平洋時間）",
+    "LoL の定期パッチは Riot クライアントでのダウンロードが必要"
+   ],
+   "sources": [
+    {
+     "label": "Riot 公式パッチスケジュール",
+     "url": "https://support.riotgames.com/en-us/league-of-legends/gameplay/patch-schedule-league-of-legends"
+    }
+   ],
+   "source_key": "lol",
+   "start": "2027-03-23",
+   "note": "日付は Riot 公式の予定日（米国太平洋時間）です。日本サーバーへの配信時刻は公式に告知されません。"
+  },
+  {
+   "id": "lol-27-7",
+   "game": "LOL",
+   "kind": "patch",
+   "title": "パッチ 27.7",
+   "all_day": true,
+   "dl": "yes",
+   "status": "scheduled",
+   "basis": [
+    "Riot 公式パッチスケジュール: パッチ 27.07 は 2027/04/06（太平洋時間）",
+    "LoL の定期パッチは Riot クライアントでのダウンロードが必要"
+   ],
+   "sources": [
+    {
+     "label": "Riot 公式パッチスケジュール",
+     "url": "https://support.riotgames.com/en-us/league-of-legends/gameplay/patch-schedule-league-of-legends"
+    }
+   ],
+   "source_key": "lol",
+   "start": "2027-04-06",
+   "note": "日付は Riot 公式の予定日（米国太平洋時間）です。日本サーバーへの配信時刻は公式に告知されません。"
+  },
+  {
+   "id": "lol-27-8",
+   "game": "LOL",
+   "kind": "patch",
+   "title": "パッチ 27.8",
+   "all_day": true,
+   "dl": "yes",
+   "status": "scheduled",
+   "basis": [
+    "Riot 公式パッチスケジュール: パッチ 27.08 は 2027/04/20（太平洋時間）",
+    "LoL の定期パッチは Riot クライアントでのダウンロードが必要"
+   ],
+   "sources": [
+    {
+     "label": "Riot 公式パッチスケジュール",
+     "url": "https://support.riotgames.com/en-us/league-of-legends/gameplay/patch-schedule-league-of-legends"
+    }
+   ],
+   "source_key": "lol",
+   "start": "2027-04-20",
+   "note": "日付は Riot 公式の予定日（米国太平洋時間）です。日本サーバーへの配信時刻は公式に告知されません。"
+  },
+  {
+   "id": "lol-27-9",
+   "game": "LOL",
+   "kind": "patch",
+   "title": "パッチ 27.9",
+   "all_day": true,
+   "dl": "yes",
+   "status": "scheduled",
+   "basis": [
+    "Riot 公式パッチスケジュール: パッチ 27.09 は 2027/05/04（太平洋時間）",
+    "LoL の定期パッチは Riot クライアントでのダウンロードが必要"
+   ],
+   "sources": [
+    {
+     "label": "Riot 公式パッチスケジュール",
+     "url": "https://support.riotgames.com/en-us/league-of-legends/gameplay/patch-schedule-league-of-legends"
+    }
+   ],
+   "source_key": "lol",
+   "start": "2027-05-04",
+   "note": "日付は Riot 公式の予定日（米国太平洋時間）です。日本サーバーへの配信時刻は公式に告知されません。"
+  },
+  {
+   "id": "lol-27-10",
+   "game": "LOL",
+   "kind": "patch",
+   "title": "パッチ 27.10",
+   "all_day": true,
+   "dl": "yes",
+   "status": "scheduled",
+   "basis": [
+    "Riot 公式パッチスケジュール: パッチ 27.10 は 2027/05/18（太平洋時間）",
+    "LoL の定期パッチは Riot クライアントでのダウンロードが必要"
+   ],
+   "sources": [
+    {
+     "label": "Riot 公式パッチスケジュール",
+     "url": "https://support.riotgames.com/en-us/league-of-legends/gameplay/patch-schedule-league-of-legends"
+    }
+   ],
+   "source_key": "lol",
+   "start": "2027-05-18",
+   "note": "日付は Riot 公式の予定日（米国太平洋時間）です。日本サーバーへの配信時刻は公式に告知されません。"
+  },
+  {
+   "id": "lol-27-11",
+   "game": "LOL",
+   "kind": "patch",
+   "title": "パッチ 27.11",
+   "all_day": true,
+   "dl": "yes",
+   "status": "scheduled",
+   "basis": [
+    "Riot 公式パッチスケジュール: パッチ 27.11 は 2027/06/01（太平洋時間）",
+    "LoL の定期パッチは Riot クライアントでのダウンロードが必要"
+   ],
+   "sources": [
+    {
+     "label": "Riot 公式パッチスケジュール",
+     "url": "https://support.riotgames.com/en-us/league-of-legends/gameplay/patch-schedule-league-of-legends"
+    }
+   ],
+   "source_key": "lol",
+   "start": "2027-06-01",
+   "note": "日付は Riot 公式の予定日（米国太平洋時間）です。日本サーバーへの配信時刻は公式に告知されません。"
+  },
+  {
+   "id": "lol-27-12",
+   "game": "LOL",
+   "kind": "patch",
+   "title": "パッチ 27.12",
+   "all_day": true,
+   "dl": "yes",
+   "status": "scheduled",
+   "basis": [
+    "Riot 公式パッチスケジュール: パッチ 27.12 は 2027/06/15（太平洋時間）",
+    "LoL の定期パッチは Riot クライアントでのダウンロードが必要"
+   ],
+   "sources": [
+    {
+     "label": "Riot 公式パッチスケジュール",
+     "url": "https://support.riotgames.com/en-us/league-of-legends/gameplay/patch-schedule-league-of-legends"
+    }
+   ],
+   "source_key": "lol",
+   "start": "2027-06-15",
+   "note": "日付は Riot 公式の予定日（米国太平洋時間）です。日本サーバーへの配信時刻は公式に告知されません。"
+  },
+  {
+   "id": "lol-27-13",
+   "game": "LOL",
+   "kind": "patch",
+   "title": "パッチ 27.13",
+   "all_day": true,
+   "dl": "yes",
+   "status": "scheduled",
+   "basis": [
+    "Riot 公式パッチスケジュール: パッチ 27.13 は 2027/06/29（太平洋時間）",
+    "LoL の定期パッチは Riot クライアントでのダウンロードが必要"
+   ],
+   "sources": [
+    {
+     "label": "Riot 公式パッチスケジュール",
+     "url": "https://support.riotgames.com/en-us/league-of-legends/gameplay/patch-schedule-league-of-legends"
+    }
+   ],
+   "source_key": "lol",
+   "start": "2027-06-29",
+   "note": "日付は Riot 公式の予定日（米国太平洋時間）です。日本サーバーへの配信時刻は公式に告知されません。"
+  },
+  {
+   "id": "lol-27-14",
+   "game": "LOL",
+   "kind": "patch",
+   "title": "パッチ 27.14",
+   "all_day": true,
+   "dl": "yes",
+   "status": "scheduled",
+   "basis": [
+    "Riot 公式パッチスケジュール: パッチ 27.14 は 2027/07/20（太平洋時間）",
+    "LoL の定期パッチは Riot クライアントでのダウンロードが必要"
+   ],
+   "sources": [
+    {
+     "label": "Riot 公式パッチスケジュール",
+     "url": "https://support.riotgames.com/en-us/league-of-legends/gameplay/patch-schedule-league-of-legends"
+    }
+   ],
+   "source_key": "lol",
+   "start": "2027-07-20",
+   "note": "日付は Riot 公式の予定日（米国太平洋時間）です。日本サーバーへの配信時刻は公式に告知されません。"
+  },
+  {
+   "id": "lol-27-15",
+   "game": "LOL",
+   "kind": "patch",
+   "title": "パッチ 27.15",
+   "all_day": true,
+   "dl": "yes",
+   "status": "scheduled",
+   "basis": [
+    "Riot 公式パッチスケジュール: パッチ 27.15 は 2027/08/03（太平洋時間）",
+    "LoL の定期パッチは Riot クライアントでのダウンロードが必要"
+   ],
+   "sources": [
+    {
+     "label": "Riot 公式パッチスケジュール",
+     "url": "https://support.riotgames.com/en-us/league-of-legends/gameplay/patch-schedule-league-of-legends"
+    }
+   ],
+   "source_key": "lol",
+   "start": "2027-08-03",
+   "note": "日付は Riot 公式の予定日（米国太平洋時間）です。日本サーバーへの配信時刻は公式に告知されません。"
   }
  ],
  "sources": [
@@ -4323,7 +4466,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-15T21:00+09:00"
+   "last_success": "2026-12-16T14:57+09:00"
   },
   {
    "key": "steam:3576070",
@@ -4333,7 +4476,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-15T21:00+09:00"
+   "last_success": "2026-12-16T14:57+09:00"
   },
   {
    "key": "steam:2357570",
@@ -4343,7 +4486,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-15T21:00+09:00"
+   "last_success": "2026-12-16T14:57+09:00"
   },
   {
    "key": "steam:1778820",
@@ -4353,7 +4496,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-15T21:00+09:00"
+   "last_success": "2026-12-16T14:57+09:00"
   },
   {
    "key": "steam:1364780",
@@ -4363,7 +4506,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-15T21:00+09:00"
+   "last_success": "2026-12-16T14:57+09:00"
   },
   {
    "key": "steam:570",
@@ -4373,7 +4516,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-15T21:00+09:00"
+   "last_success": "2026-12-16T14:57+09:00"
   },
   {
    "key": "steam:2584990",
@@ -4383,7 +4526,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-15T21:00+09:00"
+   "last_success": "2026-12-16T14:57+09:00"
   },
   {
    "key": "steam:4162040",
@@ -4393,7 +4536,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-15T21:00+09:00"
+   "last_success": "2026-12-16T14:57+09:00"
   },
   {
    "key": "blizzard_ow",
@@ -4403,7 +4546,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-15T21:00+09:00"
+   "last_success": "2026-12-16T14:57+09:00"
   },
   {
    "key": "shadowverse_wb",
@@ -4413,7 +4556,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-15T21:00+09:00"
+   "last_success": "2026-12-16T14:57+09:00"
   },
   {
    "key": "tekken8",
@@ -4423,7 +4566,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-15T21:00+09:00"
+   "last_success": "2026-12-16T14:57+09:00"
   },
   {
    "key": "sf6_official",
@@ -4433,7 +4576,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-15T21:00+09:00"
+   "last_success": "2026-12-16T14:57+09:00"
   },
   {
    "key": "hoyoplay",
@@ -4445,7 +4588,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-15T21:00+09:00"
+   "last_success": "2026-12-16T14:57+09:00"
   },
   {
    "key": "hoyoverse:gopR6Cufr3",
@@ -4455,7 +4598,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-15T21:00+09:00"
+   "last_success": "2026-12-16T14:57+09:00"
   },
   {
    "key": "hoyoverse:4ziysqXOQ8",
@@ -4465,7 +4608,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-15T21:00+09:00"
+   "last_success": "2026-12-16T14:57+09:00"
   },
   {
    "key": "hoyoverse:U5hbdsT9W7",
@@ -4475,7 +4618,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-15T21:00+09:00"
+   "last_success": "2026-12-16T14:57+09:00"
   },
   {
    "key": "lol",
@@ -4485,7 +4628,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-15T21:00+09:00"
+   "last_success": "2026-12-16T14:57+09:00"
   },
   {
    "key": "nikke",
@@ -4495,7 +4638,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2026-12-15T21:00+09:00"
+   "last_success": "2026-12-16T14:57+09:00"
   }
  ]
 }
