@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T02:12+09:00",
+ "generated_at": "2027-01-01T08:37+09:00",
  "games": [
   {
    "id": "SAZP",
@@ -11,7 +11,7 @@
     "bytes": 8765635880,
     "basis": "Steam の配信データ（Windows・日本語で入るファイルの合計）",
     "official": false,
-    "checked_at": "2027-01-01T02:12+09:00"
+    "checked_at": "2027-01-01T08:37+09:00"
    }
   },
   {
@@ -24,7 +24,7 @@
     "bytes": 87885906681,
     "basis": "Steam の配信データ（Windows・日本語で入るファイルの合計）",
     "official": false,
-    "checked_at": "2027-01-01T02:12+09:00"
+    "checked_at": "2027-01-01T08:37+09:00"
    }
   },
   {
@@ -37,7 +37,7 @@
     "bytes": 142712496947,
     "basis": "Steam の配信データ（Windows・日本語で入るファイルの合計）",
     "official": false,
-    "checked_at": "2027-01-01T02:12+09:00"
+    "checked_at": "2027-01-01T08:37+09:00"
    }
   },
   {
@@ -50,7 +50,7 @@
     "bytes": 92631567977,
     "basis": "Steam の配信データ（Windows・日本語で入るファイルの合計）",
     "official": false,
-    "checked_at": "2027-01-01T02:12+09:00"
+    "checked_at": "2027-01-01T08:37+09:00"
    }
   },
   {
@@ -63,7 +63,7 @@
     "bytes": 83052552229,
     "basis": "Steam の配信データ（Windows・日本語で入るファイルの合計）",
     "official": false,
-    "checked_at": "2027-01-01T02:12+09:00"
+    "checked_at": "2027-01-01T08:37+09:00"
    }
   },
   {
@@ -86,7 +86,7 @@
       32682488855
      ]
     ],
-    "checked_at": "2027-01-01T02:12+09:00"
+    "checked_at": "2027-01-01T08:37+09:00"
    }
   },
   {
@@ -123,7 +123,7 @@
      ]
     ],
     "version": "Ver.7.3.0",
-    "checked_at": "2027-01-01T02:12+09:00"
+    "checked_at": "2027-01-01T08:37+09:00"
    }
   },
   {
@@ -147,7 +147,7 @@
      ]
     ],
     "version": "Ver.4.8.0",
-    "checked_at": "2027-01-01T02:12+09:00"
+    "checked_at": "2027-01-01T08:37+09:00"
    }
   },
   {
@@ -170,7 +170,7 @@
       2334759467
      ]
     ],
-    "checked_at": "2027-01-01T02:12+09:00",
+    "checked_at": "2027-01-01T08:37+09:00",
     "note": "Steam 版の配信データには音声が含まれていないため、日本語音声の大きさを足しています"
    }
   },
@@ -4217,7 +4217,7 @@
    "id": "nikke-cc6e38f2a8ad9a4061ab43ca0f25ec4f550d",
    "game": "NIKKE",
    "kind": "news",
-   "title": "12月31日既知の問題について（12月31日更新）",
+   "title": "12月31日既知の問題について（1月1日更新）",
    "all_day": false,
    "dl": "unknown",
    "status": "announced",
@@ -4226,7 +4226,7 @@
    ],
    "sources": [
     {
-     "label": "NIKKE 公式サイト「12月31日既知の問題について（12月31日更新）」",
+     "label": "NIKKE 公式サイト「12月31日既知の問題について（1月1日更新）」",
      "url": "https://nikke-jp.com/newsdetail.html?content_id=cc6e38f2a8ad9a4061ab43ca0f25ec4f550d"
     }
    ],
@@ -4623,7 +4623,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2027-01-01T02:12+09:00"
+   "last_success": "2027-01-01T08:37+09:00"
   },
   {
    "key": "steam:3576070",
@@ -4633,7 +4633,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2027-01-01T02:12+09:00"
+   "last_success": "2027-01-01T08:37+09:00"
   },
   {
    "key": "steam:2357570",
@@ -4643,7 +4643,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2027-01-01T02:12+09:00"
+   "last_success": "2027-01-01T08:37+09:00"
   },
   {
    "key": "steam:1778820",
@@ -4653,7 +4653,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2027-01-01T02:12+09:00"
+   "last_success": "2027-01-01T08:37+09:00"
   },
   {
    "key": "steam:1364780",
@@ -4663,7 +4663,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2027-01-01T02:12+09:00"
+   "last_success": "2027-01-01T08:37+09:00"
   },
   {
    "key": "steam:570",
@@ -4673,7 +4673,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2027-01-01T02:12+09:00"
+   "last_success": "2027-01-01T08:37+09:00"
   },
   {
    "key": "steam:2584990",
@@ -4683,7 +4683,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2027-01-01T02:12+09:00"
+   "last_success": "2027-01-01T08:37+09:00"
   },
   {
    "key": "steam:4162040",
@@ -4693,7 +4693,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2027-01-01T02:12+09:00"
+   "last_success": "2027-01-01T08:37+09:00"
   },
   {
    "key": "blizzard_ow",
@@ -4703,7 +4703,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2027-01-01T02:12+09:00"
+   "last_success": "2027-01-01T08:37+09:00"
   },
   {
    "key": "shadowverse_wb",
@@ -4713,7 +4713,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2027-01-01T02:12+09:00"
+   "last_success": "2027-01-01T08:37+09:00"
   },
   {
    "key": "tekken8",
@@ -4723,7 +4723,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2027-01-01T02:12+09:00"
+   "last_success": "2027-01-01T08:37+09:00"
   },
   {
    "key": "sf6_official",
@@ -4733,7 +4733,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2027-01-01T02:12+09:00"
+   "last_success": "2027-01-01T08:37+09:00"
   },
   {
    "key": "hoyoplay",
@@ -4745,7 +4745,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2027-01-01T02:12+09:00"
+   "last_success": "2027-01-01T08:37+09:00"
   },
   {
    "key": "hoyoverse:gopR6Cufr3",
@@ -4755,7 +4755,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2027-01-01T02:12+09:00"
+   "last_success": "2027-01-01T08:37+09:00"
   },
   {
    "key": "hoyoverse:4ziysqXOQ8",
@@ -4765,7 +4765,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2027-01-01T02:12+09:00"
+   "last_success": "2027-01-01T08:37+09:00"
   },
   {
    "key": "hoyoverse:U5hbdsT9W7",
@@ -4775,7 +4775,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2027-01-01T02:12+09:00"
+   "last_success": "2027-01-01T08:37+09:00"
   },
   {
    "key": "lol",
@@ -4785,7 +4785,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2027-01-01T02:12+09:00"
+   "last_success": "2027-01-01T08:37+09:00"
   },
   {
    "key": "nikke",
@@ -4795,7 +4795,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2027-01-01T02:12+09:00"
+   "last_success": "2027-01-01T08:37+09:00"
   }
  ]
 }
