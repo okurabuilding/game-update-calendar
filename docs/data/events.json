@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T08:37+09:00",
+ "generated_at": "2027-01-01T15:55+09:00",
  "games": [
   {
    "id": "SAZP",
@@ -11,7 +11,7 @@
     "bytes": 8765635880,
     "basis": "Steam の配信データ（Windows・日本語で入るファイルの合計）",
     "official": false,
-    "checked_at": "2027-01-01T08:37+09:00"
+    "checked_at": "2027-01-01T15:55+09:00"
    }
   },
   {
@@ -24,7 +24,7 @@
     "bytes": 87885906681,
     "basis": "Steam の配信データ（Windows・日本語で入るファイルの合計）",
     "official": false,
-    "checked_at": "2027-01-01T08:37+09:00"
+    "checked_at": "2027-01-01T15:55+09:00"
    }
   },
   {
@@ -37,7 +37,7 @@
     "bytes": 142712496947,
     "basis": "Steam の配信データ（Windows・日本語で入るファイルの合計）",
     "official": false,
-    "checked_at": "2027-01-01T08:37+09:00"
+    "checked_at": "2027-01-01T15:55+09:00"
    }
   },
   {
@@ -50,7 +50,7 @@
     "bytes": 92631567977,
     "basis": "Steam の配信データ（Windows・日本語で入るファイルの合計）",
     "official": false,
-    "checked_at": "2027-01-01T08:37+09:00"
+    "checked_at": "2027-01-01T15:55+09:00"
    }
   },
   {
@@ -63,7 +63,7 @@
     "bytes": 83052552229,
     "basis": "Steam の配信データ（Windows・日本語で入るファイルの合計）",
     "official": false,
-    "checked_at": "2027-01-01T08:37+09:00"
+    "checked_at": "2027-01-01T15:55+09:00"
    }
   },
   {
@@ -86,7 +86,7 @@
       32682488855
      ]
     ],
-    "checked_at": "2027-01-01T08:37+09:00"
+    "checked_at": "2027-01-01T15:55+09:00"
    }
   },
   {
@@ -123,7 +123,7 @@
      ]
     ],
     "version": "Ver.7.3.0",
-    "checked_at": "2027-01-01T08:37+09:00"
+    "checked_at": "2027-01-01T15:55+09:00"
    }
   },
   {
@@ -147,7 +147,7 @@
      ]
     ],
     "version": "Ver.4.8.0",
-    "checked_at": "2027-01-01T08:37+09:00"
+    "checked_at": "2027-01-01T15:55+09:00"
    }
   },
   {
@@ -170,7 +170,7 @@
       2334759467
      ]
     ],
-    "checked_at": "2027-01-01T08:37+09:00",
+    "checked_at": "2027-01-01T15:55+09:00",
     "note": "Steam 版の配信データには音声が含まれていないため、日本語音声の大きさを足しています"
    }
   },
@@ -4234,6 +4234,27 @@
    "start": "2026-12-31T17:59+09:00"
   },
   {
+   "id": "steam-1364780-394791526213879095",
+   "game": "SF6",
+   "kind": "news",
+   "title": "新年明けましておめでとうございます!",
+   "all_day": false,
+   "dl": "unknown",
+   "status": "announced",
+   "basis": [
+    "Steamのお知らせ（種類: ニュース）"
+   ],
+   "sources": [
+    {
+     "label": "Steamのお知らせ「新年明けましておめでとうございます!」",
+     "url": "https://store.steampowered.com/news/app/1364780/view/394791526213879095"
+    }
+   ],
+   "source_key": "steam:1364780",
+   "start": "2027-01-01T10:00+09:00",
+   "excerpt": "㊗新年明けまして🐑おめでとうございます㊗昨年もスト6を多くの方に楽しんでいただけ、大変嬉しく思っております🙏今年は1月26日にティファ、春頃にボシュも参戦！40周年を迎えるストリートファイターシリーズ、2027年もよろしくお願いいたします‼️"
+  },
+  {
    "id": "lol-27-1",
    "game": "LOL",
    "kind": "patch",
@@ -4623,7 +4644,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2027-01-01T08:37+09:00"
+   "last_success": "2027-01-01T15:55+09:00"
   },
   {
    "key": "steam:3576070",
@@ -4633,7 +4654,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2027-01-01T08:37+09:00"
+   "last_success": "2027-01-01T15:55+09:00"
   },
   {
    "key": "steam:2357570",
@@ -4643,7 +4664,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2027-01-01T08:37+09:00"
+   "last_success": "2027-01-01T15:55+09:00"
   },
   {
    "key": "steam:1778820",
@@ -4653,7 +4674,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2027-01-01T08:37+09:00"
+   "last_success": "2027-01-01T15:55+09:00"
   },
   {
    "key": "steam:1364780",
@@ -4663,7 +4684,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2027-01-01T08:37+09:00"
+   "last_success": "2027-01-01T15:55+09:00"
   },
   {
    "key": "steam:570",
@@ -4673,7 +4694,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2027-01-01T08:37+09:00"
+   "last_success": "2027-01-01T15:55+09:00"
   },
   {
    "key": "steam:2584990",
@@ -4683,7 +4704,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2027-01-01T08:37+09:00"
+   "last_success": "2027-01-01T15:55+09:00"
   },
   {
    "key": "steam:4162040",
@@ -4693,7 +4714,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2027-01-01T08:37+09:00"
+   "last_success": "2027-01-01T15:55+09:00"
   },
   {
    "key": "blizzard_ow",
@@ -4703,7 +4724,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2027-01-01T08:37+09:00"
+   "last_success": "2027-01-01T15:55+09:00"
   },
   {
    "key": "shadowverse_wb",
@@ -4713,7 +4734,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2027-01-01T08:37+09:00"
+   "last_success": "2027-01-01T15:55+09:00"
   },
   {
    "key": "tekken8",
@@ -4723,7 +4744,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2027-01-01T08:37+09:00"
+   "last_success": "2027-01-01T15:55+09:00"
   },
   {
    "key": "sf6_official",
@@ -4733,7 +4754,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2027-01-01T08:37+09:00"
+   "last_success": "2027-01-01T15:55+09:00"
   },
   {
    "key": "hoyoplay",
@@ -4745,7 +4766,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2027-01-01T08:37+09:00"
+   "last_success": "2027-01-01T15:55+09:00"
   },
   {
    "key": "hoyoverse:gopR6Cufr3",
@@ -4755,7 +4776,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2027-01-01T08:37+09:00"
+   "last_success": "2027-01-01T15:55+09:00"
   },
   {
    "key": "hoyoverse:4ziysqXOQ8",
@@ -4765,7 +4786,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2027-01-01T08:37+09:00"
+   "last_success": "2027-01-01T15:55+09:00"
   },
   {
    "key": "hoyoverse:U5hbdsT9W7",
@@ -4775,7 +4796,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2027-01-01T08:37+09:00"
+   "last_success": "2027-01-01T15:55+09:00"
   },
   {
    "key": "lol",
@@ -4785,7 +4806,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2027-01-01T08:37+09:00"
+   "last_success": "2027-01-01T15:55+09:00"
   },
   {
    "key": "nikke",
@@ -4795,7 +4816,7 @@
    ],
    "ok": true,
    "message": "",
-   "last_success": "2027-01-01T08:37+09:00"
+   "last_success": "2027-01-01T15:55+09:00"
   }
  ]
 }
